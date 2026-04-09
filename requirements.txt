@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+httpx
+python-multipart
+slowapi
+beautifulsoup4
+
+torch
+torchvision
+transformers
+pandas
+numpy
+scikit-learn
+tqdm
+python-whois

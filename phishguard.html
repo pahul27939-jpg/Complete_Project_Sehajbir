@@ -1,0 +1,1364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishGuard - Multi-Channel Threat Detection Engine</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            min-height: 100vh;
+            width: 100%;
+            overflow-x: hidden;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0a0e1a 0%, #0d1117 50%, #1a0f2e 100%);
+            background-attachment: fixed;
+            color: #e0e6ed;
+            font-family: 'Inter', sans-serif;
+            position: relative;
+        }
+
+        /* Animated background gradient overlay */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(ellipse 80% 50% at 50% 0%, rgba(0, 212, 255, 0.08) 0%, transparent 50%);
+            pointer-events: none;
+            z-index: 0;
+            animation: gradientPulse 8s ease-in-out infinite;
+        }
+
+        @keyframes gradientPulse {
+            0%, 100% { opacity: 0.8; }
+            50% { opacity: 1.2; }
+        }
+
+        .container {
+            position: relative;
+            z-index: 1;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 30px 0;
+            border-bottom: 1px solid rgba(0, 212, 255, 0.1);
+            margin-bottom: 40px;
+            background: linear-gradient(90deg, rgba(0, 212, 255, 0.02) 0%, transparent 100%);
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .logo {
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #00d4ff 0%, #0099cc 100%);
+            border-radius: 12px;
+            font-size: 28px;
+            font-weight: 700;
+            color: #0a0e1a;
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+        }
+
+        .header-title {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .header-title h1 {
+            font-size: 28px;
+            font-weight: 700;
+            background: linear-gradient(135deg, #00d4ff 0%, #00b8cc 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-family: 'Space Grotesk', sans-serif;
+            letter-spacing: -0.5px;
+        }
+
+        .header-title p {
+            font-size: 12px;
+            color: #8a92a8;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .header-status {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 16px;
+            background: rgba(0, 255, 136, 0.08);
+            border: 1px solid rgba(0, 255, 136, 0.2);
+            border-radius: 8px;
+            font-size: 12px;
+            color: #00ff88;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            background: #00ff88;
+            border-radius: 50%;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        /* ===== TAB NAVIGATION ===== */
+        .tabs {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 30px;
+            border-bottom: 1px solid rgba(0, 212, 255, 0.1);
+        }
+
+        .tab-button {
+            padding: 12px 24px;
+            background: transparent;
+            border: none;
+            border-bottom: 3px solid transparent;
+            color: #8a92a8;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            font-family: 'Space Grotesk', sans-serif;
+            position: relative;
+        }
+
+        .tab-button:hover {
+            color: #00d4ff;
+            border-bottom-color: rgba(0, 212, 255, 0.3);
+        }
+
+        .tab-button.active {
+            color: #00d4ff;
+            border-bottom-color: #00d4ff;
+            box-shadow: 0 -4px 12px rgba(0, 212, 255, 0.15);
+        }
+
+        /* ===== MAIN CONTENT LAYOUT ===== */
+        .main-wrapper {
+            display: flex;
+            gap: 24px;
+            flex: 1;
+            min-height: 500px;
+        }
+
+        .main-content {
+            flex: 0 1 70%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .sidebar {
+            flex: 0 1 28%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* ===== SCANNER PANEL ===== */
+        .scanner-panel {
+            display: none;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .scanner-panel.active {
+            display: flex;
+        }
+
+        .input-group {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .input-group.textarea-group textarea {
+            min-height: 180px;
+            width: 100%;
+            padding: 16px;
+            background: rgba(26, 31, 46, 0.6);
+            border: 1px solid rgba(0, 212, 255, 0.2);
+            border-radius: 12px;
+            color: #e0e6ed;
+            font-family: 'Inter', monospace;
+            font-size: 13px;
+            resize: vertical;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+            line-height: 1.6;
+        }
+
+        .input-group.textarea-group textarea:focus {
+            outline: none;
+            border-color: #00d4ff;
+            background: rgba(26, 31, 46, 0.8);
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.1);
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 14px 16px;
+            background: rgba(26, 31, 46, 0.6);
+            border: 1px solid rgba(0, 212, 255, 0.2);
+            border-radius: 12px;
+            color: #e0e6ed;
+            font-size: 14px;
+            font-family: 'Inter', sans-serif;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .input-group input::placeholder {
+            color: rgba(224, 230, 237, 0.4);
+        }
+
+        .input-group input:focus {
+            outline: none;
+            border-color: #00d4ff;
+            background: rgba(26, 31, 46, 0.8);
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.1);
+        }
+
+        .button-group {
+            display: flex;
+            gap: 12px;
+            padding-top: 8px;
+        }
+
+        /* ===== SCAN BUTTON ===== */
+        .scan-button {
+            flex: 1;
+            padding: 14px 24px;
+            background: linear-gradient(135deg, #00d4ff 0%, #00b8cc 100%);
+            border: none;
+            border-radius: 10px;
+            color: #0a0e1a;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 0.8px;
+            cursor: pointer;
+            text-transform: uppercase;
+            font-family: 'Space Grotesk', sans-serif;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 4px 16px rgba(0, 212, 255, 0.3);
+        }
+
+        .scan-button:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .scan-button:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(0, 212, 255, 0.4);
+        }
+
+        .scan-button:hover:not(:disabled):before {
+            left: 100%;
+        }
+
+        .scan-button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        .scan-button.loading {
+            background: linear-gradient(135deg, #00b8cc 0%, #008888 100%);
+        }
+
+        /* ===== RESULTS SECTION ===== */
+        .results-section {
+            display: none;
+            flex-direction: column;
+            gap: 20px;
+            animation: slideIn 0.5s ease;
+        }
+
+        .results-section.active {
+            display: flex;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .verdict-badge {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+            border-radius: 12px;
+            font-size: 32px;
+            font-weight: 700;
+            font-family: 'Space Grotesk', sans-serif;
+            letter-spacing: 1px;
+            border: 2px solid;
+            position: relative;
+            min-height: 130px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .verdict-badge.phishing {
+            background: rgba(255, 59, 59, 0.1);
+            color: #ff6b6b;
+            border-color: #ff3b3b;
+            box-shadow: 0 0 30px rgba(255, 59, 59, 0.2), inset 0 0 30px rgba(255, 59, 59, 0.05);
+            animation: neonGlowRed 2s ease-in-out infinite;
+        }
+
+        .verdict-badge.safe {
+            background: rgba(0, 255, 136, 0.08);
+            color: #00ff88;
+            border-color: #00cc6a;
+            box-shadow: 0 0 30px rgba(0, 255, 136, 0.2), inset 0 0 30px rgba(0, 255, 136, 0.05);
+            animation: neonGlowGreen 2s ease-in-out infinite;
+        }
+
+        .verdict-badge.malware {
+            background: rgba(255, 149, 0, 0.1);
+            color: #ffb341;
+            border-color: #ff9500;
+            box-shadow: 0 0 30px rgba(255, 149, 0, 0.2), inset 0 0 30px rgba(255, 149, 0, 0.05);
+            animation: neonGlowOrange 2s ease-in-out infinite;
+        }
+
+        @keyframes neonGlowRed {
+            0%, 100% { box-shadow: 0 0 20px rgba(255, 59, 59, 0.2), inset 0 0 20px rgba(255, 59, 59, 0.05); }
+            50% { box-shadow: 0 0 40px rgba(255, 59, 59, 0.4), inset 0 0 30px rgba(255, 59, 59, 0.08); }
+        }
+
+        @keyframes neonGlowGreen {
+            0%, 100% { box-shadow: 0 0 20px rgba(0, 255, 136, 0.2), inset 0 0 20px rgba(0, 255, 136, 0.05); }
+            50% { box-shadow: 0 0 40px rgba(0, 255, 136, 0.4), inset 0 0 30px rgba(0, 255, 136, 0.08); }
+        }
+
+        @keyframes neonGlowOrange {
+            0%, 100% { box-shadow: 0 0 20px rgba(255, 149, 0, 0.2), inset 0 0 20px rgba(255, 149, 0, 0.05); }
+            50% { box-shadow: 0 0 40px rgba(255, 149, 0, 0.4), inset 0 0 30px rgba(255, 149, 0, 0.08); }
+        }
+
+        .verdict-label {
+            font-size: 24px;
+        }
+
+        .verdict-confidence {
+            font-size: 12px;
+            opacity: 0.8;
+        }
+
+        /* ===== THREAT SCORE ===== */
+        .threat-score-card {
+            background: rgba(26, 31, 46, 0.4);
+            border: 1px solid rgba(0, 212, 255, 0.15);
+            border-radius: 12px;
+            padding: 20px;
+            backdrop-filter: blur(10px);
+        }
+
+        .threat-score-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+
+        .threat-score-header label {
+            font-size: 12px;
+            color: #8a92a8;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            font-weight: 600;
+        }
+
+        .threat-score-header .score {
+            font-size: 20px;
+            font-weight: 700;
+            color: #00d4ff;
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .threat-score-bar {
+            width: 100%;
+            height: 8px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 4px;
+            overflow: hidden;
+            border: 1px solid rgba(0, 212, 255, 0.1);
+        }
+
+        .threat-score-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #00ff88, #ffde52, #ff9500, #ff3b3b);
+            width: 0%;
+            transition: width 1.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+            border-radius: 4px;
+            box-shadow: 0 0 10px rgba(255, 59, 59, 0.5);
+        }
+
+        /* ===== INTELLIGENCE CARD ===== */
+        .intelligence-card {
+            background: rgba(26, 31, 46, 0.4);
+            border: 1px solid rgba(0, 212, 255, 0.15);
+            border-radius: 12px;
+            padding: 20px;
+            backdrop-filter: blur(10px);
+        }
+
+        .card-title {
+            font-size: 13px;
+            font-weight: 600;
+            color: #00d4ff;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            margin-bottom: 16px;
+        }
+
+        .intelligence-metrics {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+
+        .metric-bar {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .metric-label {
+            font-size: 11px;
+            color: #8a92a8;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+        }
+
+        .metric-percentage {
+            font-size: 16px;
+            font-weight: 700;
+            color: #e0e6ed;
+        }
+
+        .metric-bar-bg {
+            width: 100%;
+            height: 6px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 3px;
+            overflow: hidden;
+            border: 1px solid rgba(0, 212, 255, 0.1);
+        }
+
+        .metric-bar-fill {
+            height: 100%;
+            border-radius: 3px;
+            width: 0%;
+            transition: width 1s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        .benign .metric-bar-fill {
+            background: linear-gradient(90deg, #00ff88, #00cc6a);
+        }
+
+        .phishing .metric-bar-fill {
+            background: linear-gradient(90deg, #ff3b3b, #ff6b6b);
+        }
+
+        .malware .metric-bar-fill {
+            background: linear-gradient(90deg, #ff9500, #ffb341);
+        }
+
+        .intelligence-details {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            padding-top: 12px;
+            border-top: 1px solid rgba(0, 212, 255, 0.1);
+        }
+
+        .detail-item {
+            font-size: 11px;
+        }
+
+        .detail-label {
+            color: #8a92a8;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            margin-bottom: 4px;
+            font-weight: 600;
+        }
+
+        .detail-value {
+            color: #e0e6ed;
+            font-weight: 500;
+        }
+
+        /* ===== EXPLANATION CARD ===== */
+        .explanation-card {
+            background: rgba(26, 31, 46, 0.4);
+            border: 1px solid rgba(0, 212, 255, 0.15);
+            border-radius: 12px;
+            padding: 20px;
+            backdrop-filter: blur(10px);
+        }
+
+        .explanation-items {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .explanation-item {
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+            font-size: 12px;
+            line-height: 1.5;
+        }
+
+        .explanation-icon {
+            width: 20px;
+            height: 20px;
+            min-width: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: rgba(0, 212, 255, 0.2);
+            color: #00d4ff;
+            font-size: 10px;
+            margin-top: 2px;
+            font-weight: 700;
+        }
+
+        .explanation-text {
+            color: #b4bcc9;
+            line-height: 1.6;
+        }
+
+        /* ===== LOADING STATE ===== */
+        .loading-animation {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            padding: 40px;
+        }
+
+        .loading-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #00d4ff;
+            animation: loadingBounce 1.4s infinite;
+        }
+
+        .loading-dot:nth-child(1) { animation-delay: -0.32s; }
+        .loading-dot:nth-child(2) { animation-delay: -0.16s; }
+        .loading-dot:nth-child(3) { animation-delay: 0s; }
+
+        @keyframes loadingBounce {
+            0%, 80%, 100% {
+                opacity: 0.3;
+                transform: translateY(0);
+            }
+            40% {
+                opacity: 1;
+                transform: translateY(-10px);
+            }
+        }
+
+        /* ===== SCAN HISTORY SIDEBAR ===== */
+        .history-sidebar {
+            background: rgba(26, 31, 46, 0.3);
+            border: 1px solid rgba(0, 212, 255, 0.15);
+            border-radius: 12px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            backdrop-filter: blur(10px);
+            height: fit-content;
+        }
+
+        .sidebar-title {
+            font-size: 13px;
+            font-weight: 600;
+            color: #00d4ff;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid rgba(0, 212, 255, 0.1);
+        }
+
+        .history-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            flex: 1;
+            overflow-y: auto;
+            max-height: 400px;
+            padding-right: 8px;
+        }
+
+        .history-list::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .history-list::-webkit-scrollbar-track {
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+        }
+
+        .history-list::-webkit-scrollbar-thumb {
+            background: rgba(0, 212, 255, 0.3);
+            border-radius: 10px;
+        }
+
+        .history-list::-webkit-scrollbar-thumb:hover {
+            background: rgba(0, 212, 255, 0.5);
+        }
+
+        .history-item {
+            display: flex;
+            gap: 10px;
+            padding: 10px;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 8px;
+            border-left: 3px solid;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 11px;
+        }
+
+        .history-item:hover {
+            background: rgba(0, 212, 255, 0.08);
+            transform: translateX(4px);
+        }
+
+        .history-item.phishing {
+            border-left-color: #ff3b3b;
+        }
+
+        .history-item.safe {
+            border-left-color: #00ff88;
+        }
+
+        .history-item.malware {
+            border-left-color: #ff9500;
+        }
+
+        .history-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            overflow: hidden;
+        }
+
+        .history-title {
+            color: #e0e6ed;
+            font-weight: 500;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .history-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .history-verdict {
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 10px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+        }
+
+        .history-verdict.phishing {
+            background: rgba(255, 59, 59, 0.2);
+            color: #ff6b6b;
+        }
+
+        .history-verdict.safe {
+            background: rgba(0, 255, 136, 0.2);
+            color: #00ff88;
+        }
+
+        .history-verdict.malware {
+            background: rgba(255, 149, 0, 0.2);
+            color: #ffb341;
+        }
+
+        .history-time {
+            color: #8a92a8;
+            font-size: 10px;
+        }
+
+        .clear-history-btn {
+            padding: 10px 16px;
+            background: transparent;
+            border: 1px solid rgba(255, 59, 59, 0.4);
+            border-radius: 8px;
+            color: #ff6b6b;
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            cursor: pointer;
+            margin-top: 12px;
+            transition: all 0.3s ease;
+        }
+
+        .clear-history-btn:hover {
+            background: rgba(255, 59, 59, 0.1);
+            border-color: #ff3b3b;
+            box-shadow: 0 0 15px rgba(255, 59, 59, 0.1);
+        }
+
+        .empty-history {
+            text-align: center;
+            color: #8a92a8;
+            font-size: 12px;
+            padding: 20px 0;
+        }
+
+        /* ===== RESPONSIVE DESIGN ===== */
+        @media (max-width: 1024px) {
+            .main-wrapper {
+                gap: 20px;
+            }
+
+            .main-content {
+                flex: 0 1 65%;
+            }
+
+            .sidebar {
+                flex: 0 1 32%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 16px;
+            }
+
+            header {
+                flex-wrap: wrap;
+                padding: 20px 0;
+                gap: 16px;
+            }
+
+            .header-left {
+                flex: 0 1 auto;
+            }
+
+            .header-status {
+                flex: 1;
+                min-width: 150px;
+                justify-content: center;
+            }
+
+            .header-title h1 {
+                font-size: 20px;
+            }
+
+            .main-wrapper {
+                flex-direction: column;
+                gap: 24px;
+                min-height: auto;
+            }
+
+            .main-content {
+                flex: 1;
+            }
+
+            .sidebar {
+                flex: 1;
+            }
+
+            .history-sidebar {
+                order: -1;
+            }
+
+            .intelligence-metrics {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .intelligence-details {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 12px;
+            }
+
+            .logo {
+                width: 40px;
+                height: 40px;
+                font-size: 22px;
+            }
+
+            .header-title h1 {
+                font-size: 18px;
+            }
+
+            .header-title p {
+                display: none;
+            }
+
+            .header-status {
+                font-size: 11px;
+                padding: 6px 12px;
+            }
+
+            .tabs {
+                margin-bottom: 20px;
+            }
+
+            .tab-button {
+                flex: 1;
+                text-align: center;
+                padding: 10px 12px;
+                font-size: 11px;
+            }
+
+            .verdict-badge {
+                min-height: 100px;
+                font-size: 22px;
+            }
+
+            .intelligence-metrics {
+                grid-template-columns: 1fr;
+            }
+
+            .intelligence-details {
+                gap: 8px;
+            }
+
+            .button-group {
+                flex-direction: column;
+            }
+
+            .scan-button {
+                padding: 12px 16px;
+                font-size: 12px;
+            }
+
+            .input-group input {
+                padding: 12px 14px;
+                font-size: 13px;
+            }
+
+            .input-group.textarea-group textarea {
+                min-height: 140px;
+                padding: 14px;
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- HEADER -->
+        <header>
+            <div class="header-left">
+                <div class="logo">⚔</div>
+                <div class="header-title">
+                    <h1>PhishGuard</h1>
+                    <p>Multi-Channel Threat Detection Engine</p>
+                </div>
+            </div>
+            <div class="header-status">
+                <div class="status-dot"></div>
+                <span>PROTECTION ACTIVE</span>
+            </div>
+        </header>
+
+        <!-- TAB NAVIGATION -->
+        <div class="tabs">
+            <button class="tab-button active" data-tab="url">URL Scanner</button>
+            <button class="tab-button" data-tab="email">Email Scanner</button>
+        </div>
+
+        <!-- MAIN WRAPPER -->
+        <div class="main-wrapper">
+            <!-- MAIN CONTENT -->
+            <div class="main-content">
+                <!-- URL SCANNER PANEL -->
+                <div class="scanner-panel active" id="url-scanner">
+                    <div class="input-group">
+                        <input type="text" id="url-input" placeholder="Enter URL to scan..." />
+                    </div>
+                    <div class="button-group">
+                        <button class="scan-button" id="url-scan-btn">SCAN URL</button>
+                    </div>
+
+                    <!-- RESULTS -->
+                    <div class="results-section" id="url-results">
+                        <div class="verdict-badge" id="url-verdict">
+                            <span class="verdict-label">SCANNING</span>
+                        </div>
+
+                        <div class="threat-score-card">
+                            <div class="threat-score-header">
+                                <label>Threat Score</label>
+                                <div class="score" id="url-score">60/100</div>
+                            </div>
+                            <div class="threat-score-bar">
+                                <div class="threat-score-fill" id="url-score-fill"></div>
+                            </div>
+                        </div>
+
+                        <div class="intelligence-card">
+                            <div class="card-title">URL Classifier Intelligence</div>
+                            <div class="intelligence-metrics">
+                                <div class="metric-bar benign">
+                                    <div class="metric-label">Benign</div>
+                                    <div class="metric-percentage" id="url-benign">35%</div>
+                                    <div class="metric-bar-bg">
+                                        <div class="metric-bar-fill" style="width: 0%;" id="url-benign-bar"></div>
+                                    </div>
+                                </div>
+                                <div class="metric-bar phishing">
+                                    <div class="metric-label">Phishing</div>
+                                    <div class="metric-percentage" id="url-phishing">45%</div>
+                                    <div class="metric-bar-bg">
+                                        <div class="metric-bar-fill" style="width: 0%;" id="url-phishing-bar"></div>
+                                    </div>
+                                </div>
+                                <div class="metric-bar malware">
+                                    <div class="metric-label">Malware</div>
+                                    <div class="metric-percentage" id="url-malware">20%</div>
+                                    <div class="metric-bar-bg">
+                                        <div class="metric-bar-fill" style="width: 0%;" id="url-malware-bar"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="intelligence-details">
+                                <div class="detail-item">
+                                    <div class="detail-label">Prediction</div>
+                                    <div class="detail-value" id="url-prediction">Phishing</div>
+                                </div>
+                                <div class="detail-item">
+                                    <div class="detail-label">Model Confidence</div>
+                                    <div class="detail-value" id="url-confidence">87%</div>
+                                </div>
+                                <div class="detail-item">
+                                    <div class="detail-label">Detection Signals</div>
+                                    <div class="detail-value" id="url-signals">12</div>
+                                </div>
+                                <div class="detail-item">
+                                    <div class="detail-label">Safety Screening</div>
+                                    <div class="detail-value" id="url-screening">ACTIVE</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="explanation-card">
+                            <div class="card-title">Analysis Explanation</div>
+                            <div class="explanation-items" id="url-explanation">
+                                <div class="explanation-item">
+                                    <div class="explanation-icon">✓</div>
+                                    <div class="explanation-text">Domain registration shows suspicious patterns</div>
+                                </div>
+                                <div class="explanation-item">
+                                    <div class="explanation-icon">✓</div>
+                                    <div class="explanation-text">SSL certificate issued recently</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EMAIL SCANNER PANEL -->
+                <div class="scanner-panel" id="email-scanner">
+                    <div class="input-group textarea-group">
+                        <textarea id="email-input" placeholder="Paste email content to scan (headers, body, sender information)..."></textarea>
+                    </div>
+                    <div class="button-group">
+                        <button class="scan-button" id="email-scan-btn">SCAN EMAIL</button>
+                    </div>
+
+                    <!-- RESULTS -->
+                    <div class="results-section" id="email-results">
+                        <div class="verdict-badge" id="email-verdict">
+                            <span class="verdict-label">SCANNING</span>
+                        </div>
+
+                        <div class="threat-score-card">
+                            <div class="threat-score-header">
+                                <label>Threat Score</label>
+                                <div class="score" id="email-score">60/100</div>
+                            </div>
+                            <div class="threat-score-bar">
+                                <div class="threat-score-fill" id="email-score-fill"></div>
+                            </div>
+                        </div>
+
+                        <div class="intelligence-card">
+                            <div class="card-title">Email Classifier Intelligence</div>
+                            <div class="intelligence-metrics">
+                                <div class="metric-bar benign">
+                                    <div class="metric-label">Benign</div>
+                                    <div class="metric-percentage" id="email-benign">35%</div>
+                                    <div class="metric-bar-bg">
+                                        <div class="metric-bar-fill" style="width: 0%;" id="email-benign-bar"></div>
+                                    </div>
+                                </div>
+                                <div class="metric-bar phishing">
+                                    <div class="metric-label">Phishing</div>
+                                    <div class="metric-percentage" id="email-phishing">45%</div>
+                                    <div class="metric-bar-bg">
+                                        <div class="metric-bar-fill" style="width: 0%;" id="email-phishing-bar"></div>
+                                    </div>
+                                </div>
+                                <div class="metric-bar malware">
+                                    <div class="metric-label">Malware</div>
+                                    <div class="metric-percentage" id="email-malware">20%</div>
+                                    <div class="metric-bar-bg">
+                                        <div class="metric-bar-fill" style="width: 0%;" id="email-malware-bar"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="intelligence-details">
+                                <div class="detail-item">
+                                    <div class="detail-label">Prediction</div>
+                                    <div class="detail-value" id="email-prediction">Phishing</div>
+                                </div>
+                                <div class="detail-item">
+                                    <div class="detail-label">Model Confidence</div>
+                                    <div class="detail-value" id="email-confidence">87%</div>
+                                </div>
+                                <div class="detail-item">
+                                    <div class="detail-label">Detection Signals</div>
+                                    <div class="detail-value" id="email-signals">12</div>
+                                </div>
+                                <div class="detail-item">
+                                    <div class="detail-label">Signal Status</div>
+                                    <div class="detail-value" id="email-signal-status">ACTIVE</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="explanation-card">
+                            <div class="card-title">Analysis Explanation</div>
+                            <div class="explanation-items" id="email-explanation">
+                                <div class="explanation-item">
+                                    <div class="explanation-icon">✓</div>
+                                    <div class="explanation-text">Sender address does not match organization domain</div>
+                                </div>
+                                <div class="explanation-item">
+                                    <div class="explanation-icon">✓</div>
+                                    <div class="explanation-text">Email contains suspicious links requesting credentials</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SIDEBAR -->
+            <div class="sidebar">
+                <div class="history-sidebar">
+                    <div class="sidebar-title">Scan History</div>
+                    <div class="history-list" id="history-list">
+                        <div class="empty-history">No scans yet</div>
+                    </div>
+                    <button class="clear-history-btn" id="clear-history-btn">CLEAR HISTORY</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ===== STATE MANAGEMENT =====
+        const state = {
+            currentTab: 'url',
+            history: JSON.parse(localStorage.getItem('phishguard_history')) || [],
+            isScanning: false
+        };
+
+        // ===== MOCK DATA GENERATOR =====
+        const mockResponses = {
+            url: [
+                { verdict: 'phishing', score: 75, benign: 15, phishing: 70, malware: 15, confidence: 92, signals: 14, explanations: ['Domain mimics legitimate service', 'Recently registered domain', 'SSL certificate suspicious', 'Forms requesting credentials'] },
+                { verdict: 'safe', score: 8, benign: 92, phishing: 5, malware: 3, confidence: 95, signals: 2, explanations: ['Domain is well-established', 'Valid SSL certificate from trusted authority', 'No malicious scripts detected', 'Content appears legitimate'] },
+                { verdict: 'malware', score: 88, benign: 8, phishing: 25, malware: 67, confidence: 89, signals: 18, explanations: ['Known malware signature detected', 'Suspicious binary download detected', 'Command & control communication patterns', 'Exploitation attempt detected'] },
+                { verdict: 'phishing', score: 62, benign: 28, phishing: 55, malware: 17, confidence: 84, signals: 11, explanations: ['URL structure deceptive', 'Email spoofing indicators', 'Authentication attempt trap', 'Data harvesting form detected'] }
+            ],
+            email: [
+                { verdict: 'phishing', score: 81, benign: 12, phishing: 75, malware: 13, confidence: 88, signals: 15, explanations: ['Sender address spoofed', 'Contains malicious attachment links', 'Requests immediate action', 'Grammar inconsistencies detected'] },
+                { verdict: 'safe', score: 5, benign: 95, phishing: 3, malware: 2, confidence: 97, signals: 1, explanations: ['Verified from trusted sender', 'Standard business communication', 'No suspicious attachments', 'Content matches expected format'] },
+                { verdict: 'malware', score: 92, benign: 5, phishing: 20, malware: 75, confidence: 91, signals: 20, explanations: ['Suspicious attachment detected', 'Archive contains executable', 'Macro-enabled document risk', 'File hash matches malware database'] },
+                { verdict: 'phishing', score: 68, benign: 25, phishing: 58, malware: 17, confidence: 86, signals: 12, explanations: ['Generic greeting instead of name', 'Urgency tactics used', 'Credential harvesting form embedded', 'Brand impersonation detected'] }
+            ]
+        };
+
+        // ===== UTILITY FUNCTIONS =====
+        function generateMockResult(scanType) {
+            return mockResponses[scanType][Math.floor(Math.random() * mockResponses[scanType].length)];
+        }
+
+        function getRelativeTime(timestamp) {
+            const now = Date.now();
+            const diff = now - timestamp;
+            const seconds = Math.floor(diff / 1000);
+            const minutes = Math.floor(seconds / 60);
+            const hours = Math.floor(minutes / 60);
+            const days = Math.floor(hours / 24);
+
+            if (seconds < 60) return 'just now';
+            if (minutes < 60) return `${minutes}m ago`;
+            if (hours < 24) return `${hours}h ago`;
+            return `${days}d ago`;
+        }
+
+        function getTruncatedText(text, maxLength = 40) {
+            return text.length > maxLength ? text.substring(0, maxLength) + '...' : text;
+        }
+
+        // ===== RENDER FUNCTIONS =====
+        function renderResults(result, scanType) {
+            const resultElement = document.getElementById(`${scanType}-results`);
+            const verdictElement = document.getElementById(`${scanType}-verdict`);
+            const scoreElement = document.getElementById(`${scanType}-score`);
+            const scoreFillElement = document.getElementById(`${scanType}-score-fill`);
+
+            // Update verdict
+            verdictElement.className = 'verdict-badge ' + result.verdict;
+            verdictElement.innerHTML = `
+                <span class="verdict-label">${result.verdict.toUpperCase()}</span>
+                <span class="verdict-confidence">${result.confidence}% confident</span>
+            `;
+
+            // Update score
+            scoreElement.textContent = `${result.score}/100`;
+
+            // Animate score bar
+            setTimeout(() => {
+                scoreFillElement.style.width = result.score + '%';
+            }, 100);
+
+            // Update metrics
+            const benignEl = document.getElementById(`${scanType}-benign`);
+            const phishingEl = document.getElementById(`${scanType}-phishing`);
+            const malwareEl = document.getElementById(`${scanType}-malware`);
+
+            benignEl.textContent = result.benign + '%';
+            phishingEl.textContent = result.phishing + '%';
+            malwareEl.textContent = result.malware + '%';
+
+            // Animate metric bars
+            setTimeout(() => {
+                document.getElementById(`${scanType}-benign-bar`).style.width = result.benign + '%';
+                document.getElementById(`${scanType}-phishing-bar`).style.width = result.phishing + '%';
+                document.getElementById(`${scanType}-malware-bar`).style.width = result.malware + '%';
+            }, 100);
+
+            // Update details
+            document.getElementById(`${scanType}-prediction`).textContent = result.verdict.toUpperCase();
+            document.getElementById(`${scanType}-confidence`).textContent = result.confidence + '%';
+            document.getElementById(`${scanType}-signals`).textContent = result.signals;
+
+            // Update explanations
+            const explanationContainer = document.getElementById(`${scanType}-explanation`);
+            explanationContainer.innerHTML = result.explanations.map(exp => `
+                <div class="explanation-item">
+                    <div class="explanation-icon">✓</div>
+                    <div class="explanation-text">${exp}</div>
+                </div>
+            `).join('');
+
+            resultElement.classList.add('active');
+        }
+
+        function renderHistory() {
+            const historyList = document.getElementById('history-list');
+            
+            if (state.history.length === 0) {
+                historyList.innerHTML = '<div class="empty-history">No scans yet</div>';
+                return;
+            }
+
+            historyList.innerHTML = state.history.map((item, index) => `
+                <div class="history-item ${item.verdict}">
+                    <div class="history-content">
+                        <div class="history-title">${getTruncatedText(item.text)}</div>
+                        <div class="history-meta">
+                            <span class="history-verdict ${item.verdict}">${item.verdict.toUpperCase()}</span>
+                            <span class="history-time">${getRelativeTime(item.timestamp)}</span>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // ===== EVENT HANDLERS =====
+        function initializeEventListeners() {
+            // Tab switching
+            document.querySelectorAll('.tab-button').forEach(button => {
+                button.addEventListener('click', () => {
+                    document.querySelectorAll('.tab-button').forEach(b => b.classList.remove('active'));
+                    document.querySelectorAll('.scanner-panel').forEach(p => p.classList.remove('active'));
+                    
+                    button.classList.add('active');
+                    const tab = button.getAttribute('data-tab');
+                    state.currentTab = tab;
+                    document.getElementById(`${tab}-scanner`).classList.add('active');
+                });
+            });
+
+            // URL scan
+            document.getElementById('url-scan-btn').addEventListener('click', async () => {
+                const input = document.getElementById('url-input').value.trim();
+                if (!input) return;
+
+                state.isScanning = true;
+                document.getElementById('url-scan-btn').disabled = true;
+                document.getElementById('url-scan-btn').classList.add('loading');
+
+                // Simulate API call
+                await new Promise(resolve => setTimeout(resolve, 1500));
+
+                const result = generateMockResult('url');
+                renderResults(result, 'url');
+
+                // Add to history
+                state.history.unshift({
+                    text: input,
+                    verdict: result.verdict,
+                    timestamp: Date.now(),
+                    type: 'url'
+                });
+                localStorage.setItem('phishguard_history', JSON.stringify(state.history));
+                renderHistory();
+
+                state.isScanning = false;
+                document.getElementById('url-scan-btn').disabled = false;
+                document.getElementById('url-scan-btn').classList.remove('loading');
+            });
+
+            // Email scan
+            document.getElementById('email-scan-btn').addEventListener('click', async () => {
+                const input = document.getElementById('email-input').value.trim();
+                if (!input) return;
+
+                state.isScanning = true;
+                document.getElementById('email-scan-btn').disabled = true;
+                document.getElementById('email-scan-btn').classList.add('loading');
+
+                // Simulate API call
+                await new Promise(resolve => setTimeout(resolve, 1500));
+
+                const result = generateMockResult('email');
+                renderResults(result, 'email');
+
+                // Add to history
+                state.history.unshift({
+                    text: input.substring(0, 50),
+                    verdict: result.verdict,
+                    timestamp: Date.now(),
+                    type: 'email'
+                });
+                localStorage.setItem('phishguard_history', JSON.stringify(state.history));
+                renderHistory();
+
+                state.isScanning = false;
+                document.getElementById('email-scan-btn').disabled = false;
+                document.getElementById('email-scan-btn').classList.remove('loading');
+            });
+
+            // Clear history
+            document.getElementById('clear-history-btn').addEventListener('click', () => {
+                if (confirm('Are you sure you want to clear all scan history?')) {
+                    state.history = [];
+                    localStorage.setItem('phishguard_history', JSON.stringify(state.history));
+                    renderHistory();
+                }
+            });
+
+            // Enter key on inputs
+            document.getElementById('url-input').addEventListener('keypress', (e) => {
+                if (e.key === 'Enter') document.getElementById('url-scan-btn').click();
+            });
+
+            document.getElementById('email-input').addEventListener('keypress', (e) => {
+                if (e.ctrlKey && e.key === 'Enter') document.getElementById('email-scan-btn').click();
+            });
+        }
+
+        // ===== INITIALIZATION =====
+        function init() {
+            initializeEventListeners();
+            renderHistory();
+        }
+
+        // Initialize on DOM ready
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', init);
+        } else {
+            init();
+        }
+    </script>
+</body>
+</html>

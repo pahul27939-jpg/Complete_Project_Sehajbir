@@ -1,0 +1,10 @@
+url,js_trace,label
+http://benign-site1.com,trace1,0
+http://benign-site2.com,trace2,0
+http://benign-site3.com,trace3,0
+http://phishing-site1.com,trace4,1
+http://phishing-site2.com,trace5,1
+http://phishing-site3.com,trace6,1
+http://malware-site1.com,trace7,2
+http://malware-site2.com,trace8,2
+http://malware-site3.com,trace9,2
