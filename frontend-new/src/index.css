@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #7c3aed;
+  --radius-xl: 0.75rem;
+}
+
+:root {
+  background-color: black;
+  color: white;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: black;
+  color: white;
+}
+
+/* Custom transitions and utility classes from user request */
+@layer utilities {
+  .hover-glow {
+    @apply transition-all duration-300 hover:shadow-purple-500/20 hover:shadow-lg;
+  }
+  
+  .gradient-text {
+    @apply bg-gradient-to-r from-purple-400 to-pink-500 text-transparent bg-clip-text;
+  }
+}

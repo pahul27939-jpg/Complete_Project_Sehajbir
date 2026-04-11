@@ -19,3 +19,12 @@ venv.bak/
 
 # Huggingface and Torch caches
 .cache/
+
+# Node
+node_modules/
+dist/
+.DS_Store
+
+# DB
+scan_cache.db
+scan_history.json

@@ -36,6 +36,7 @@ async def check(url: str) -> dict:
         first = results[0]
         verdicts = first.get("verdicts", {}).get("overall", {})
         score = int(verdicts.get("score", 0) or 0)
+        page = first.get("page", {})
 
         return {
             "status": "ok",
@@ -44,6 +45,9 @@ async def check(url: str) -> dict:
             "score": score,
             "categories": verdicts.get("categories", []),
             "report_url": first.get("result") or f"https://urlscan.io/search/#{quote(query)}",
+            "screenshot_url": first.get("screenshot"),
+            "brand": page.get("brand"),
+            "server": page.get("server")
         }
     except Exception as exc:
         return {

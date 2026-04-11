@@ -242,6 +242,9 @@ class ScanResponse(BaseModel):
     fusion_explanation: str
     layer5_result: Optional[Dict] = None
     explanation: Optional[Dict[str, float]] = None
+    screenshot_url: Optional[str] = None
+    domain_age: Optional[int] = None
+    ssl_result: Optional[Dict] = None
     timestamp: str
 
 class BatchScanRequest(BaseModel):
@@ -386,6 +389,9 @@ async def scan_url(request: ScanRequest):
             fusion_explanation=fused["explanation"],
             layer5_result=layer5_result,
             explanation=explanation,
+            screenshot_url=urlscan_result.get("screenshot_url"),
+            domain_age=fused.get("domain_age") or 0,
+            ssl_result=ssl_result,
             timestamp=datetime.utcnow().isoformat()
         )
         

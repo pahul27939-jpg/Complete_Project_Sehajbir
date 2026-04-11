@@ -2105,5 +2105,1007 @@
     "explanation": null,
     "timestamp": "2026-04-09T13:38:46.431174",
     "scan_type": "url"
+  },
+  {
+    "url": "http://ums.lpu.in/lpuums/",
+    "verdict": "SAFE",
+    "confidence": 1.0,
+    "threat_score": 0,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.85,
+        "Phishing": 0.11250000000000002,
+        "Malware": 0.037500000000000006
+      },
+      "confidence": 0.85,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 0,
+      "undetected": 0,
+      "total_engines": 0,
+      "scan_url": "",
+      "threat_names": [],
+      "status": "unavailable",
+      "error": "Header value must be str or bytes, not <class 'NoneType'>"
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": [],
+      "status": "unavailable",
+      "error": "Client error '403 Forbidden' for url 'https://safebrowsing.googleapis.com/v4/threatMatches:find?key='\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": false,
+      "malicious": false,
+      "score": 0,
+      "report_url": "https://urlscan.io/search/#page.url%3A%22http%3A//ums.lpu.in/lpuums/%22"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Domain is on verified trusted list. No threat.",
+    "layer5_result": {
+      "page_title": "\r\n\tUMS | Lovely Professional University | University Management System\r\n",
+      "login_form_suspicion": 20,
+      "brand_impersonation_suspicion": 45,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 65
+    },
+    "explanation": null,
+    "timestamp": "2026-04-11T14:13:28.344506",
+    "scan_type": "url"
+  },
+  {
+    "url": "http://www.youtube.com/",
+    "verdict": "SAFE",
+    "confidence": 1.0,
+    "threat_score": 0,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.85,
+        "Phishing": 0.11250000000000002,
+        "Malware": 0.037500000000000006
+      },
+      "confidence": 0.85,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 0,
+      "undetected": 0,
+      "total_engines": 0,
+      "scan_url": "",
+      "threat_names": [],
+      "status": "unavailable",
+      "error": "Header value must be str or bytes, not <class 'NoneType'>"
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": [],
+      "status": "unavailable",
+      "error": "Client error '403 Forbidden' for url 'https://safebrowsing.googleapis.com/v4/threatMatches:find?key='\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": true,
+      "malicious": false,
+      "score": 0,
+      "categories": [],
+      "report_url": "https://urlscan.io/api/v1/result/019d34a8-f4f7-749d-86de-11f98458555c/"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Domain is on verified trusted list. No threat.",
+    "layer5_result": {
+      "page_title": "YouTube",
+      "login_form_suspicion": 0,
+      "brand_impersonation_suspicion": 45,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 45
+    },
+    "explanation": null,
+    "timestamp": "2026-04-11T14:13:59.602620",
+    "scan_type": "url"
+  },
+  {
+    "url": "http://www.linkedin.com/jobs/view/4382012867/",
+    "verdict": "SAFE",
+    "confidence": 1.0,
+    "threat_score": 0,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.85,
+        "Phishing": 0.11250000000000002,
+        "Malware": 0.037500000000000006
+      },
+      "confidence": 0.85,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 0,
+      "undetected": 0,
+      "total_engines": 0,
+      "scan_url": "",
+      "threat_names": [],
+      "status": "unavailable",
+      "error": "Header value must be str or bytes, not <class 'NoneType'>"
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": [],
+      "status": "unavailable",
+      "error": "Client error '403 Forbidden' for url 'https://safebrowsing.googleapis.com/v4/threatMatches:find?key='\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": false,
+      "malicious": false,
+      "score": 0,
+      "report_url": "https://urlscan.io/search/#page.url%3A%22http%3A//www.linkedin.com/jobs/view/4382012867/%22"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Domain is on verified trusted list. No threat.",
+    "layer5_result": {
+      "page_title": "",
+      "login_form_suspicion": 0,
+      "brand_impersonation_suspicion": 0,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 0
+    },
+    "explanation": null,
+    "timestamp": "2026-04-11T14:14:32.545410",
+    "scan_type": "url"
+  },
+  {
+    "url": "https://google.com",
+    "verdict": "SAFE",
+    "confidence": 1.0,
+    "threat_score": 0,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.65,
+        "Phishing": 0.26249999999999996,
+        "Malware": 0.0875
+      },
+      "confidence": 0.65,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 0,
+      "undetected": 0,
+      "total_engines": 0,
+      "scan_url": "",
+      "threat_names": [],
+      "status": "unavailable",
+      "error": "Header value must be str or bytes, not <class 'NoneType'>"
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": [],
+      "status": "unavailable",
+      "error": "Client error '403 Forbidden' for url 'https://safebrowsing.googleapis.com/v4/threatMatches:find?key='\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": true,
+      "malicious": false,
+      "score": 0,
+      "categories": [],
+      "report_url": "https://urlscan.io/api/v1/result/019d7cf4-8a81-7719-a810-e6bda920fbef/"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Domain is on verified trusted list. No threat.",
+    "layer5_result": {
+      "page_title": "Google",
+      "login_form_suspicion": 20,
+      "brand_impersonation_suspicion": 45,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 65
+    },
+    "explanation": null,
+    "timestamp": "2026-04-11T14:50:54.179639",
+    "scan_type": "url"
+  },
+  {
+    "url": "http://login-verify-secure.com",
+    "verdict": "PHISHING",
+    "confidence": 0.45,
+    "threat_score": 60,
+    "ai_result": {
+      "prediction": "Phishing",
+      "probabilities": {
+        "Benign": 0.47000000000000003,
+        "Phishing": 0.45,
+        "Malware": 0.08000000000000002
+      },
+      "confidence": 0.45,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 0,
+      "undetected": 0,
+      "total_engines": 0,
+      "scan_url": "",
+      "threat_names": [],
+      "status": "unavailable",
+      "error": "Header value must be str or bytes, not <class 'NoneType'>"
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": [],
+      "status": "unavailable",
+      "error": "Client error '403 Forbidden' for url 'https://safebrowsing.googleapis.com/v4/threatMatches:find?key='\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": false,
+      "malicious": false,
+      "score": 0,
+      "report_url": "https://urlscan.io/search/#page.url%3A%22http%3A//login-verify-secure.com%22"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Classifier output indicates Phishing with 45.00% confidence. Threat intelligence shows 0 benign (0.0%), 0 with threat signals (0.0%) out of 0 threat engines. Web safety validation did not identify direct threat matches. Final decision: PHISHING.",
+    "layer5_result": {
+      "page_title": "",
+      "login_form_suspicion": 0,
+      "brand_impersonation_suspicion": 0,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 0
+    },
+    "explanation": null,
+    "timestamp": "2026-04-11T14:51:18.500732",
+    "scan_type": "url"
+  },
+  {
+    "url": "http://login",
+    "verdict": "PHISHING",
+    "confidence": 0.45,
+    "threat_score": 60,
+    "ai_result": {
+      "prediction": "Phishing",
+      "probabilities": {
+        "Benign": 0.47000000000000003,
+        "Phishing": 0.45,
+        "Malware": 0.08000000000000002
+      },
+      "confidence": 0.45,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 0,
+      "undetected": 0,
+      "total_engines": 0,
+      "scan_url": "",
+      "threat_names": [],
+      "status": "unavailable",
+      "error": "Header value must be str or bytes, not <class 'NoneType'>"
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": [],
+      "status": "unavailable",
+      "error": "Client error '403 Forbidden' for url 'https://safebrowsing.googleapis.com/v4/threatMatches:find?key='\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": true,
+      "malicious": false,
+      "score": 0,
+      "categories": [],
+      "report_url": "https://urlscan.io/api/v1/result/019d7c1c-99e6-727c-a9e8-0bdeee57d146/"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Classifier output indicates Phishing with 45.00% confidence. Threat intelligence shows 0 benign (0.0%), 0 with threat signals (0.0%) out of 0 threat engines. Web safety validation did not identify direct threat matches. Final decision: PHISHING.",
+    "layer5_result": {
+      "page_title": "",
+      "login_form_suspicion": 0,
+      "brand_impersonation_suspicion": 0,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 0
+    },
+    "explanation": null,
+    "timestamp": "2026-04-11T15:09:06.188073",
+    "scan_type": "url"
+  },
+  {
+    "url": "http://phishing",
+    "verdict": "SUSPICIOUS",
+    "confidence": 0.85,
+    "threat_score": 45,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.85,
+        "Phishing": 0.11250000000000002,
+        "Malware": 0.037500000000000006
+      },
+      "confidence": 0.85,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 0,
+      "undetected": 0,
+      "total_engines": 0,
+      "scan_url": "",
+      "threat_names": [],
+      "status": "unavailable",
+      "error": "Header value must be str or bytes, not <class 'NoneType'>"
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": [],
+      "status": "unavailable",
+      "error": "Client error '403 Forbidden' for url 'https://safebrowsing.googleapis.com/v4/threatMatches:find?key='\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": true,
+      "malicious": false,
+      "score": 0,
+      "categories": [],
+      "report_url": "https://urlscan.io/api/v1/result/019d6e0a-5c22-7295-adfa-99fcd768e97f/"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Classifier output indicates Benign with 85.00% confidence. Threat intelligence shows 0 benign (0.0%), 0 with threat signals (0.0%) out of 0 threat engines. Web safety validation did not identify direct threat matches. Final decision: SUSPICIOUS.",
+    "layer5_result": {
+      "page_title": "",
+      "login_form_suspicion": 0,
+      "brand_impersonation_suspicion": 0,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 0
+    },
+    "explanation": null,
+    "timestamp": "2026-04-11T15:12:54.250768",
+    "scan_type": "url"
+  },
+  {
+    "url": "http://www.google.com",
+    "verdict": "SAFE",
+    "confidence": 1.0,
+    "threat_score": 0,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.85,
+        "Phishing": 0.11250000000000002,
+        "Malware": 0.037500000000000006
+      },
+      "confidence": 0.85,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 0,
+      "undetected": 0,
+      "total_engines": 0,
+      "scan_url": "",
+      "threat_names": [],
+      "status": "unavailable",
+      "error": "Header value must be str or bytes, not <class 'NoneType'>"
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": [],
+      "status": "unavailable",
+      "error": "Client error '403 Forbidden' for url 'https://safebrowsing.googleapis.com/v4/threatMatches:find?key='\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": true,
+      "malicious": false,
+      "score": 0,
+      "categories": [],
+      "report_url": "https://urlscan.io/api/v1/result/019d43f0-3ef5-70da-bfa2-78f3b7c71bc7/"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Domain is on verified trusted list. No threat.",
+    "layer5_result": {
+      "page_title": "Google",
+      "login_form_suspicion": 20,
+      "brand_impersonation_suspicion": 45,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 65
+    },
+    "explanation": null,
+    "timestamp": "2026-04-11T15:53:09.438598",
+    "scan_type": "url"
+  },
+  {
+    "url": "https://google.com",
+    "verdict": "SAFE",
+    "confidence": 1.0,
+    "threat_score": 0,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.65,
+        "Phishing": 0.26249999999999996,
+        "Malware": 0.0875
+      },
+      "confidence": 0.65,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 0,
+      "undetected": 0,
+      "total_engines": 0,
+      "scan_url": "",
+      "threat_names": [],
+      "status": "unavailable",
+      "error": "Header value must be str or bytes, not <class 'NoneType'>"
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": [],
+      "status": "unavailable",
+      "error": "Client error '403 Forbidden' for url 'https://safebrowsing.googleapis.com/v4/threatMatches:find?key='\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": true,
+      "malicious": false,
+      "score": 0,
+      "categories": [],
+      "report_url": "https://urlscan.io/api/v1/result/019d7d0b-a9cf-715a-9e08-21d693531531/"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Domain is on verified trusted list. No threat.",
+    "layer5_result": {
+      "page_title": "Google",
+      "login_form_suspicion": 20,
+      "brand_impersonation_suspicion": 45,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 65
+    },
+    "explanation": null,
+    "timestamp": "2026-04-11T16:00:25.533104",
+    "scan_type": "url"
+  },
+  {
+    "url": "https://google.comhttp://verify-bank-login-secure.xyz",
+    "verdict": "SUSPICIOUS",
+    "confidence": 0.8018867924528301,
+    "threat_score": 45,
+    "ai_result": {
+      "prediction": "Malware",
+      "probabilities": {
+        "Benign": 0.009433962264150943,
+        "Phishing": 0.18867924528301888,
+        "Malware": 0.8018867924528301
+      },
+      "confidence": 0.8018867924528301,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 0,
+      "undetected": 0,
+      "total_engines": 0,
+      "scan_url": "",
+      "threat_names": [],
+      "status": "unavailable",
+      "error": "Header value must be str or bytes, not <class 'NoneType'>"
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": [],
+      "status": "unavailable",
+      "error": "Client error '403 Forbidden' for url 'https://safebrowsing.googleapis.com/v4/threatMatches:find?key='\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": false,
+      "malicious": false,
+      "score": 0,
+      "report_url": "https://urlscan.io/search/#page.url%3A%22https%3A//google.comhttp%3A//verify-bank-login-secure.xyz%22"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Classifier output indicates Malware with 80.19% confidence. Threat intelligence shows 0 benign (0.0%), 0 with threat signals (0.0%) out of 0 threat engines. Web safety validation did not identify direct threat matches. Final decision: SUSPICIOUS.",
+    "layer5_result": {
+      "page_title": "",
+      "login_form_suspicion": 0,
+      "brand_impersonation_suspicion": 0,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 0
+    },
+    "explanation": null,
+    "timestamp": "2026-04-11T16:01:15.886087",
+    "scan_type": "url"
+  },
+  {
+    "url": "http://verify-bank-login-secure.xyz",
+    "verdict": "PHISHING",
+    "confidence": 0.7619047619047619,
+    "threat_score": 60,
+    "ai_result": {
+      "prediction": "Malware",
+      "probabilities": {
+        "Benign": 0.04761904761904758,
+        "Phishing": 0.19047619047619047,
+        "Malware": 0.7619047619047619
+      },
+      "confidence": 0.7619047619047619,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 0,
+      "undetected": 0,
+      "total_engines": 0,
+      "scan_url": "",
+      "threat_names": [],
+      "status": "unavailable",
+      "error": "Header value must be str or bytes, not <class 'NoneType'>"
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": [],
+      "status": "unavailable",
+      "error": "Client error '403 Forbidden' for url 'https://safebrowsing.googleapis.com/v4/threatMatches:find?key='\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": false,
+      "malicious": false,
+      "score": 0,
+      "report_url": "https://urlscan.io/search/#page.url%3A%22http%3A//verify-bank-login-secure.xyz%22"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Classifier output indicates Malware with 76.19% confidence. Threat intelligence shows 0 benign (0.0%), 0 with threat signals (0.0%) out of 0 threat engines. Web safety validation did not identify direct threat matches. Final decision: PHISHING.",
+    "layer5_result": {
+      "page_title": "",
+      "login_form_suspicion": 0,
+      "brand_impersonation_suspicion": 0,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 0
+    },
+    "explanation": null,
+    "timestamp": "2026-04-11T16:01:27.959413",
+    "scan_type": "url"
+  },
+  {
+    "url": "https://google.co",
+    "verdict": "SAFE",
+    "confidence": 0.65,
+    "threat_score": 13,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.65,
+        "Phishing": 0.26249999999999996,
+        "Malware": 0.0875
+      },
+      "confidence": 0.65,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 0,
+      "undetected": 0,
+      "total_engines": 0,
+      "scan_url": "",
+      "threat_names": [],
+      "status": "unavailable",
+      "error": "Header value must be str or bytes, not <class 'NoneType'>"
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": [],
+      "status": "unavailable",
+      "error": "Client error '403 Forbidden' for url 'https://safebrowsing.googleapis.com/v4/threatMatches:find?key='\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": true,
+      "malicious": false,
+      "score": 0,
+      "categories": [],
+      "report_url": "https://urlscan.io/api/v1/result/019d00d2-926c-7758-9675-d38831f093a5/"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Classifier output indicates Benign with 65.00% confidence. Threat intelligence shows 0 benign (0.0%), 0 with threat signals (0.0%) out of 0 threat engines. Web safety validation did not identify direct threat matches. Domain age is 5889 days, which reduced the risk score by 20 points. Final decision: SAFE.",
+    "layer5_result": {
+      "page_title": "Google",
+      "login_form_suspicion": 20,
+      "brand_impersonation_suspicion": 45,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 65
+    },
+    "explanation": null,
+    "timestamp": "2026-04-11T16:05:05.223738",
+    "scan_type": "url"
+  },
+  {
+    "url": "http://ums.lpu.in",
+    "verdict": "SAFE",
+    "confidence": 1.0,
+    "threat_score": 0,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.85,
+        "Phishing": 0.11250000000000002,
+        "Malware": 0.037500000000000006
+      },
+      "confidence": 0.85,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 0,
+      "undetected": 0,
+      "total_engines": 0,
+      "scan_url": "",
+      "threat_names": [],
+      "status": "unavailable",
+      "error": "Header value must be str or bytes, not <class 'NoneType'>"
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": [],
+      "status": "unavailable",
+      "error": "Client error '403 Forbidden' for url 'https://safebrowsing.googleapis.com/v4/threatMatches:find?key='\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": true,
+      "malicious": false,
+      "score": 0,
+      "categories": [],
+      "report_url": "https://urlscan.io/api/v1/result/1fa538cd-6def-4c5b-978f-1e4d4df760dd/"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Domain is on verified trusted list. No threat.",
+    "layer5_result": {
+      "page_title": "LPU UMS Login \u2013 Student & Faculty Login Portal | ums.lpu.in",
+      "login_form_suspicion": 0,
+      "brand_impersonation_suspicion": 45,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 45
+    },
+    "explanation": null,
+    "timestamp": "2026-04-11T16:07:16.786780",
+    "scan_type": "url"
+  },
+  {
+    "url": "https://www.linkedin.com/jobs/view/4382012867/",
+    "verdict": "SAFE",
+    "confidence": 1.0,
+    "threat_score": 0,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.95,
+        "Phishing": 0.037500000000000006,
+        "Malware": 0.0125
+      },
+      "confidence": 0.95,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 0,
+      "undetected": 0,
+      "total_engines": 0,
+      "scan_url": "",
+      "threat_names": [],
+      "status": "unavailable",
+      "error": "Header value must be str or bytes, not <class 'NoneType'>"
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": [],
+      "status": "unavailable",
+      "error": "Client error '403 Forbidden' for url 'https://safebrowsing.googleapis.com/v4/threatMatches:find?key='\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": false,
+      "malicious": false,
+      "score": 0,
+      "report_url": "https://urlscan.io/search/#page.url%3A%22https%3A//www.linkedin.com/jobs/view/4382012867/%22"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Domain is on verified trusted list. No threat.",
+    "layer5_result": {
+      "page_title": "",
+      "login_form_suspicion": 20,
+      "brand_impersonation_suspicion": 45,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 65
+    },
+    "explanation": null,
+    "timestamp": "2026-04-11T16:07:52.481682",
+    "scan_type": "url"
   }
 ]

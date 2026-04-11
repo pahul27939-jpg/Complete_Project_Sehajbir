@@ -432,7 +432,8 @@ def combine(ai_result, vt_result, gsb_result, phishtank_result=None, urlscan_res
         "verdict": verdict,
         "threat_score": threat_score,
         "confidence": confidence,
-        "explanation": explanation
+        "explanation": explanation,
+        "domain_age": domain_age_days
     }
 
 
