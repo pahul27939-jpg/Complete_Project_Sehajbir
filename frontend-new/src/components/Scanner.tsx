@@ -102,6 +102,8 @@ export default function Scanner() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
 
+  const API_BASE_URL = "http://localhost:8080";
+
   const handleScan = async () => {
     if (!input) return;
     
@@ -110,7 +112,7 @@ export default function Scanner() {
     setError("");
     
     try {
-      const response = await fetch("/api/scan", {
+      const response = await fetch(`${API_BASE_URL}/api/scan`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ 

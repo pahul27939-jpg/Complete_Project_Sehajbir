@@ -40,7 +40,8 @@ async def rate_limit_handler(request, exc):
     )
 
 # Static files
-app.mount("/static", StaticFiles(directory="frontend"), name="static")
+frontend_path = os.path.join(os.path.dirname(__file__), "../frontend-new")
+app.mount("/static", StaticFiles(directory=frontend_path), name="static")
 
 # Include routers
 app.include_router(scan_router, prefix="/api")
