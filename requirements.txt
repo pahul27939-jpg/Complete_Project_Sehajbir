@@ -4,7 +4,7 @@ httpx
 python-multipart
 slowapi
 beautifulsoup4
-
+gunicorn
 torch
 torchvision
 transformers
