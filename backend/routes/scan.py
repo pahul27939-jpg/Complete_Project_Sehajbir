@@ -13,6 +13,7 @@ from bs4 import BeautifulSoup
 from urllib.parse import urlparse
 import ssl
 import socket
+from functools import lru_cache
 
 from backend.services.model_service import get_shap_explanation, predict
 from backend.services.virustotal_service import scan as vt_scan
@@ -42,7 +43,7 @@ async def check_ssl_certificate(domain):
             socket.socket(socket.AF_INET),
             server_hostname=domain
         )
-        conn.settimeout(3.0)
+        conn.settimeout(1.5)
         conn.connect((domain, 443))
         cert = conn.getpeercert()
         conn.close()
@@ -75,7 +76,7 @@ async def check_ssl_certificate(domain):
 async def fetch_page_title(url):
     """Fetch page title from URL"""
     try:
-        async with httpx.AsyncClient(timeout=5) as c:
+        async with httpx.AsyncClient(timeout=3) as c:
             r = await c.get(url, follow_redirects=True)
             soup = BeautifulSoup(r.text, 'html.parser')
             return soup.title.string if soup.title else ""
@@ -85,7 +86,7 @@ async def fetch_page_title(url):
 async def fetch_page_html(url):
     """Fetch page HTML for analysis"""
     try:
-        async with httpx.AsyncClient(timeout=5) as c:
+        async with httpx.AsyncClient(timeout=3) as c:
             r = await c.get(url, follow_redirects=True)
             return r.text
     except:
@@ -223,6 +224,12 @@ def _remove_cached_result(url: str):
 # Initialize cache database
 _init_cache_db()
 
+# Implement caching for previously scanned URLs
+@lru_cache(maxsize=1000)
+def cached_scan(url):
+    # Perform the scan and return the result
+    return perform_checks(url)
+
 class ScanRequest(BaseModel):
     url: str
     js_trace: Optional[str] = ""
@@ -259,150 +266,10 @@ class BatchScanResponse(BaseModel):
     timestamp: str
 
 @router.post("/scan", response_model=ScanResponse, response_model_exclude_none=True)
-async def scan_url(request: ScanRequest):
+async def scan_url(url: str):
     try:
-        # Validate and normalize URL
-        normalized_url = normalize_url(request.url)
-        
-        # Check cache first
-        cached_result = _get_cached_result(normalized_url)
-        if cached_result:
-            return ScanResponse(**cached_result)
-        
-        # Run AI model
-        ai_result = predict(normalized_url, request.js_trace or "")
-        explanation = (
-            get_shap_explanation(normalized_url, request.js_trace or "")
-            if request.include_explanation
-            else None
-        )
-        
-        # Run external checks concurrently (Layers 1-4) + Layer 5 Advanced Analysis + SSL Check
-        concurrent_results = await asyncio.gather(
-            vt_scan(normalized_url),
-            gsb_check(normalized_url),
-            phishtank_check(normalized_url),
-            urlscan_check(normalized_url),
-            checkphish_check(normalized_url),
-            fetch_page_title(normalized_url),
-            fetch_page_html(normalized_url),
-            check_ssl_certificate(urlparse(normalized_url).netloc),
-            return_exceptions=True,
-        )
-
-        vt_result, gsb_result, phishtank_result, urlscan_result, checkphish_result, page_title, page_html, ssl_result = concurrent_results
-
-        if isinstance(vt_result, Exception):
-            vt_result = {
-                "malicious": 0,
-                "suspicious": 0,
-                "harmless": 0,
-                "undetected": 0,
-                "total_engines": 0,
-                "scan_url": "",
-                "threat_names": [],
-                "status": "unavailable",
-                "error": str(vt_result),
-            }
-        if isinstance(gsb_result, Exception):
-            gsb_result = {
-                "is_safe": True,
-                "threat_types": [],
-                "platform_types": [],
-                "status": "unavailable",
-                "error": str(gsb_result),
-            }
-        if isinstance(phishtank_result, Exception):
-            phishtank_result = {
-                "status": "unavailable",
-                "in_database": False,
-                "is_phish": False,
-                "verified": False,
-                "error": str(phishtank_result),
-            }
-        if isinstance(urlscan_result, Exception):
-            urlscan_result = {
-                "status": "unavailable",
-                "found": False,
-                "malicious": False,
-                "score": 0,
-                "error": str(urlscan_result),
-                "report_url": "",
-            }
-        if isinstance(checkphish_result, Exception):
-            checkphish_result = {
-                "status": "unavailable",
-                "malicious": False,
-                "score": 0,
-                "error": str(checkphish_result),
-            }
-        
-        # =====================================================
-        # LAYER 5: ADVANCED PAGE ANALYSIS
-        # =====================================================
-        layer5_result = {
-            "page_title": page_title if not isinstance(page_title, Exception) else "",
-            "login_form_suspicion": 0,
-            "brand_impersonation_suspicion": 0,
-            "title_domain_mismatch_suspicion": 0,
-            "total_layer5_suspicion": 0,
-        }
-        
-        if not isinstance(page_html, Exception) and page_html:
-            # Run Layer 5 analyses sequentially
-            layer5_result["login_form_suspicion"] = await login_form_detection(page_html, normalized_url)
-            layer5_result["brand_impersonation_suspicion"] = await brand_impersonation_check(page_html, normalized_url)
-            
-            if not isinstance(page_title, Exception) and page_title:
-                layer5_result["title_domain_mismatch_suspicion"] = await page_title_domain_mismatch_check(page_title, normalized_url)
-        
-        layer5_result["total_layer5_suspicion"] = (
-            layer5_result["login_form_suspicion"] +
-            layer5_result["brand_impersonation_suspicion"] +
-            layer5_result["title_domain_mismatch_suspicion"]
-        )
-        
-        # Handle SSL result if exception
-        if isinstance(ssl_result, Exception):
-            ssl_result = {"valid": None, "self_signed": False, "domain_match": False, "error": str(ssl_result)}
-        
-        # Fuse results with Layer 5 and SSL scoring
-        fused = combine(
-            ai_result, vt_result, gsb_result, phishtank_result, urlscan_result, checkphish_result,
-            url=normalized_url,
-            layer5_suspicion=layer5_result["total_layer5_suspicion"],
-            ssl_result=ssl_result
-        )
-        
-        # Create response
-        response = ScanResponse(
-            url=normalized_url,
-            verdict=fused["verdict"],
-            confidence=fused["confidence"],
-            threat_score=fused["threat_score"],
-            ai_result=ai_result,
-            vt_result=vt_result,
-            gsb_result=gsb_result,
-            phishtank_result=phishtank_result,
-            urlscan_result=urlscan_result,
-            checkphish_result=checkphish_result,
-            fusion_explanation=fused["explanation"],
-            layer5_result=layer5_result,
-            explanation=explanation,
-            screenshot_url=urlscan_result.get("screenshot_url"),
-            domain_age=fused.get("domain_age") or 0,
-            ssl_result=ssl_result,
-            timestamp=datetime.utcnow().isoformat()
-        )
-        
-        # Cache the result
-        _set_cached_result(normalized_url, response.dict())
-        
-        # Save to history
-        save_scan({**response.dict(), "scan_type": "url"})
-        
-        return response
-        
+        result = await cached_scan(url)
+        return result
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
 

@@ -1,1324 +1,5 @@
 [
   {
-    "url": "https://ums.lpu.in/lpuums/",
-    "verdict": "SAFE",
-    "confidence": 0.99,
-    "threat_score": 5,
-    "ai_result": {
-      "prediction": "Phishing",
-      "probabilities": {
-        "Benign": 0.3312000632286072,
-        "Phishing": 0.3402494490146637,
-        "Malware": 0.32855045795440674
-      },
-      "confidence": 0.3402494490146637,
-      "mode": "model",
-      "attention_weights": []
-    },
-    "vt_result": {
-      "malicious": 0,
-      "suspicious": 0,
-      "harmless": 62,
-      "undetected": 33,
-      "total_engines": 95,
-      "scan_url": "https://www.virustotal.com/gui/url/u-84a999222a7cca2fa7a02661667cbfe6be025f4d96c364bc01d2e0410214f192-eb157c33/detection",
-      "threat_names": []
-    },
-    "gsb_result": {
-      "is_safe": true,
-      "threat_types": [],
-      "platform_types": []
-    },
-    "phishtank_result": {
-      "status": "unavailable",
-      "in_database": false,
-      "is_phish": false,
-      "verified": false,
-      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    "urlscan_result": {
-      "status": "ok",
-      "found": true,
-      "malicious": false,
-      "score": 0,
-      "categories": [],
-      "report_url": "https://urlscan.io/api/v1/result/019bf3cb-47de-712f-a4c8-18a5b92ff7f2/"
-    },
-    "checkphish_result": {
-      "status": "not_configured",
-      "malicious": false,
-      "score": 0,
-      "message": "Set CHECKPHISH_API_KEY to enable this module"
-    },
-    "fusion_explanation": "Domain is on verified trusted list. No threat.",
-    "layer5_result": {
-      "page_title": "\r\n\tUMS | Lovely Professional University | University Management System\r\n",
-      "login_form_suspicion": 55,
-      "brand_impersonation_suspicion": 45,
-      "title_domain_mismatch_suspicion": 0,
-      "total_layer5_suspicion": 100
-    },
-    "explanation": null,
-    "timestamp": "2026-03-26T15:28:52.359294",
-    "scan_type": "url"
-  },
-  {
-    "url": "https://github.com/Aayush-Ash/phishing-detection",
-    "verdict": "SAFE",
-    "confidence": 0.99,
-    "threat_score": 5,
-    "ai_result": {
-      "prediction": "Phishing",
-      "probabilities": {
-        "Benign": 0.33301886916160583,
-        "Phishing": 0.33580583333969116,
-        "Malware": 0.331175297498703
-      },
-      "confidence": 0.33580583333969116,
-      "mode": "model",
-      "attention_weights": []
-    },
-    "vt_result": {
-      "malicious": 0,
-      "suspicious": 0,
-      "harmless": 66,
-      "undetected": 29,
-      "total_engines": 95,
-      "scan_url": "https://www.virustotal.com/gui/url/u-76c11c8e9df8f7ea96a73a27d05baf04e6176024d5ed6d5acafc6e7a8a047e8a-3ce59b0f/detection",
-      "threat_names": []
-    },
-    "gsb_result": {
-      "is_safe": true,
-      "threat_types": [],
-      "platform_types": []
-    },
-    "phishtank_result": {
-      "status": "unavailable",
-      "in_database": false,
-      "is_phish": false,
-      "verified": false,
-      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    "urlscan_result": {
-      "status": "ok",
-      "found": false,
-      "malicious": false,
-      "score": 0,
-      "report_url": "https://urlscan.io/search/#page.url%3A%22https%3A//github.com/Aayush-Ash/phishing-detection%22"
-    },
-    "checkphish_result": {
-      "status": "not_configured",
-      "malicious": false,
-      "score": 0,
-      "message": "Set CHECKPHISH_API_KEY to enable this module"
-    },
-    "fusion_explanation": "Domain is on verified trusted list. No threat.",
-    "layer5_result": {
-      "page_title": "GitHub - Aayush-Ash/phishing-detection \u00b7 GitHub",
-      "login_form_suspicion": 20,
-      "brand_impersonation_suspicion": 45,
-      "title_domain_mismatch_suspicion": 0,
-      "total_layer5_suspicion": 65
-    },
-    "explanation": null,
-    "timestamp": "2026-03-26T15:50:39.246842",
-    "scan_type": "url"
-  },
-  {
-    "url": "https://armande.docu301299.pro/captcha.php",
-    "verdict": "PHISHING",
-    "confidence": 0.33434680104255676,
-    "threat_score": 80,
-    "ai_result": {
-      "prediction": "Phishing",
-      "probabilities": {
-        "Benign": 0.33379891514778137,
-        "Phishing": 0.33434680104255676,
-        "Malware": 0.3318542540073395
-      },
-      "confidence": 0.33434680104255676,
-      "mode": "model",
-      "attention_weights": []
-    },
-    "vt_result": {
-      "malicious": 7,
-      "suspicious": 0,
-      "harmless": 53,
-      "undetected": 35,
-      "total_engines": 95,
-      "scan_url": "https://www.virustotal.com/gui/url/u-749bf617f3f1a2acf9718a55ee05de5a81043dea268c9a5d8ac2b24a46e1fe3a-a53a99fd/detection",
-      "threat_names": []
-    },
-    "gsb_result": {
-      "is_safe": true,
-      "threat_types": [],
-      "platform_types": []
-    },
-    "phishtank_result": {
-      "status": "unavailable",
-      "in_database": false,
-      "is_phish": false,
-      "verified": false,
-      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    "urlscan_result": {
-      "status": "ok",
-      "found": false,
-      "malicious": false,
-      "score": 0,
-      "report_url": "https://urlscan.io/search/#page.url%3A%22https%3A//armande.docu301299.pro/captcha.php%22"
-    },
-    "checkphish_result": {
-      "status": "not_configured",
-      "malicious": false,
-      "score": 0,
-      "message": "Set CHECKPHISH_API_KEY to enable this module"
-    },
-    "fusion_explanation": "Classifier output indicates Phishing with 33.43% confidence. Threat intelligence shows 0 benign (0.0%), 7 with threat signals (7.4%) out of 95 threat engines. Web safety validation did not identify direct threat matches. Final decision: PHISHING.",
-    "layer5_result": {
-      "page_title": "Attention Required! | Cloudflare",
-      "login_form_suspicion": 0,
-      "brand_impersonation_suspicion": 0,
-      "title_domain_mismatch_suspicion": 0,
-      "total_layer5_suspicion": 0
-    },
-    "explanation": null,
-    "timestamp": "2026-03-26T15:51:47.177659",
-    "scan_type": "url"
-  },
-  {
-    "url": "https://www.docu301299.pro/",
-    "verdict": "PHISHING",
-    "confidence": 0.33728742599487305,
-    "threat_score": 80,
-    "ai_result": {
-      "prediction": "Phishing",
-      "probabilities": {
-        "Benign": 0.33283767104148865,
-        "Phishing": 0.33728742599487305,
-        "Malware": 0.3298748731613159
-      },
-      "confidence": 0.33728742599487305,
-      "mode": "model",
-      "attention_weights": []
-    },
-    "vt_result": {
-      "malicious": 11,
-      "suspicious": 0,
-      "harmless": 53,
-      "undetected": 31,
-      "total_engines": 95,
-      "scan_url": "https://www.virustotal.com/gui/url/u-70b193b986d4e85b7b8e34a4d61607f4f5f7409fa6d156aeb716a31a7bc72baa-a1aba656/detection",
-      "threat_names": []
-    },
-    "gsb_result": {
-      "is_safe": true,
-      "threat_types": [],
-      "platform_types": []
-    },
-    "phishtank_result": {
-      "status": "unavailable",
-      "in_database": false,
-      "is_phish": false,
-      "verified": false,
-      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    "urlscan_result": {
-      "status": "ok",
-      "found": true,
-      "malicious": false,
-      "score": 0,
-      "categories": [],
-      "report_url": "https://urlscan.io/api/v1/result/019d2ae1-8788-74f7-b2a6-48154ca18717/"
-    },
-    "checkphish_result": {
-      "status": "not_configured",
-      "malicious": false,
-      "score": 0,
-      "message": "Set CHECKPHISH_API_KEY to enable this module"
-    },
-    "fusion_explanation": "Classifier output indicates Phishing with 33.73% confidence. Threat intelligence shows 0 benign (0.0%), 11 with threat signals (11.6%) out of 95 threat engines. Web safety validation did not identify direct threat matches. Final decision: PHISHING.",
-    "layer5_result": {
-      "page_title": "Attention Required! | Cloudflare",
-      "login_form_suspicion": 0,
-      "brand_impersonation_suspicion": 0,
-      "title_domain_mismatch_suspicion": 0,
-      "total_layer5_suspicion": 0
-    },
-    "explanation": null,
-    "timestamp": "2026-03-26T16:26:37.587193",
-    "scan_type": "url"
-  },
-  {
-    "url": "https://github.com/github-copilot/pro",
-    "verdict": "SAFE",
-    "confidence": 0.99,
-    "threat_score": 5,
-    "ai_result": {
-      "prediction": "Phishing",
-      "probabilities": {
-        "Benign": 0.3349430561065674,
-        "Phishing": 0.3354642987251282,
-        "Malware": 0.32959267497062683
-      },
-      "confidence": 0.3354642987251282,
-      "mode": "model",
-      "attention_weights": []
-    },
-    "vt_result": {
-      "malicious": 0,
-      "suspicious": 0,
-      "harmless": 67,
-      "undetected": 28,
-      "total_engines": 95,
-      "scan_url": "https://www.virustotal.com/gui/url/u-c4c57ef7c031e29c238311b772ae6ed180c102a7c82bc05763daf280e488f2ae-16772044/detection",
-      "threat_names": []
-    },
-    "gsb_result": {
-      "is_safe": true,
-      "threat_types": [],
-      "platform_types": []
-    },
-    "phishtank_result": {
-      "status": "unavailable",
-      "in_database": false,
-      "is_phish": false,
-      "verified": false,
-      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    "urlscan_result": {
-      "status": "ok",
-      "found": false,
-      "malicious": false,
-      "score": 0,
-      "report_url": "https://urlscan.io/search/#page.url%3A%22https%3A//github.com/github-copilot/pro%22"
-    },
-    "checkphish_result": {
-      "status": "not_configured",
-      "malicious": false,
-      "score": 0,
-      "message": "Set CHECKPHISH_API_KEY to enable this module"
-    },
-    "fusion_explanation": "Domain is on verified trusted list. No threat.",
-    "layer5_result": {
-      "page_title": "Signup to GitHub Copilot Pro \u00b7 GitHub",
-      "login_form_suspicion": 20,
-      "brand_impersonation_suspicion": 45,
-      "title_domain_mismatch_suspicion": 0,
-      "total_layer5_suspicion": 65
-    },
-    "explanation": null,
-    "timestamp": "2026-03-26T18:44:03.715265",
-    "scan_type": "url"
-  },
-  {
-    "url": "https://ciedigitaie0218.info",
-    "verdict": "SUSPICIOUS",
-    "confidence": 0.33792179822921753,
-    "threat_score": 100,
-    "ai_result": {
-      "prediction": "Phishing",
-      "probabilities": {
-        "Benign": 0.331762433052063,
-        "Phishing": 0.33792179822921753,
-        "Malware": 0.3303157389163971
-      },
-      "confidence": 0.33792179822921753,
-      "mode": "model",
-      "attention_weights": []
-    },
-    "vt_result": {
-      "malicious": 22,
-      "suspicious": 0,
-      "harmless": 46,
-      "undetected": 27,
-      "total_engines": 95,
-      "scan_url": "https://www.virustotal.com/gui/url/u-6ac55a4f6814e819fcc63459e11a42c08d63c955c2da001afbea9e2e9d29c2a9-b239b956/detection",
-      "threat_names": []
-    },
-    "gsb_result": {
-      "is_safe": true,
-      "threat_types": [],
-      "platform_types": []
-    },
-    "phishtank_result": {
-      "status": "unavailable",
-      "in_database": false,
-      "is_phish": false,
-      "verified": false,
-      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    "urlscan_result": {
-      "status": "ok",
-      "found": true,
-      "malicious": false,
-      "score": 0,
-      "categories": [],
-      "report_url": "https://urlscan.io/api/v1/result/019d26d6-a130-7199-a075-3eaf4403d4cb/"
-    },
-    "checkphish_result": {
-      "status": "not_configured",
-      "malicious": false,
-      "score": 0,
-      "message": "Set CHECKPHISH_API_KEY to enable this module"
-    },
-    "fusion_explanation": "Classifier output indicates Phishing with 33.79% confidence. Threat intelligence shows 0 benign (0.0%), 22 with threat signals (23.2%) out of 95 threat engines. Web safety validation did not identify direct threat matches. Final decision: SUSPICIOUS.",
-    "layer5_result": {
-      "page_title": "",
-      "login_form_suspicion": 0,
-      "brand_impersonation_suspicion": 0,
-      "title_domain_mismatch_suspicion": 0,
-      "total_layer5_suspicion": 0
-    },
-    "explanation": null,
-    "timestamp": "2026-03-26T18:46:56.057448",
-    "scan_type": "url"
-  },
-  {
-    "url": "https://ssb.colonelvyas.org/#free-ssb-training",
-    "verdict": "SAFE",
-    "confidence": 0.3389456868171692,
-    "threat_score": 7,
-    "ai_result": {
-      "prediction": "Phishing",
-      "probabilities": {
-        "Benign": 0.33261895179748535,
-        "Phishing": 0.3389456868171692,
-        "Malware": 0.32843542098999023
-      },
-      "confidence": 0.3389456868171692,
-      "mode": "model",
-      "attention_weights": []
-    },
-    "vt_result": {
-      "malicious": 0,
-      "suspicious": 0,
-      "harmless": 63,
-      "undetected": 32,
-      "total_engines": 95,
-      "scan_url": "https://www.virustotal.com/gui/url/u-2ac6b6ea324464b358c59011cf9d8e3c8423f19fe7147afb7fc1506dd20f755c-8bd3a1ca/detection",
-      "threat_names": []
-    },
-    "gsb_result": {
-      "is_safe": true,
-      "threat_types": [],
-      "platform_types": []
-    },
-    "phishtank_result": {
-      "status": "unavailable",
-      "in_database": false,
-      "is_phish": false,
-      "verified": false,
-      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    "urlscan_result": {
-      "status": "ok",
-      "found": false,
-      "malicious": false,
-      "score": 0,
-      "report_url": "https://urlscan.io/search/#page.url%3A%22https%3A//ssb.colonelvyas.org/%23free-ssb-training%22"
-    },
-    "checkphish_result": {
-      "status": "not_configured",
-      "malicious": false,
-      "score": 0,
-      "message": "Set CHECKPHISH_API_KEY to enable this module"
-    },
-    "fusion_explanation": "Classifier output indicates Phishing with 33.89% confidence. Threat intelligence shows 0 benign (0.0%), 0 with threat signals (0.0%) out of 95 threat engines. Web safety validation did not identify direct threat matches. Domain age is 1057 days, which reduced the risk score by 20 points. Final decision: SAFE.",
-    "layer5_result": {
-      "page_title": "SSB Mock Tests and More - DOSPDP",
-      "login_form_suspicion": 0,
-      "brand_impersonation_suspicion": 45,
-      "title_domain_mismatch_suspicion": 0,
-      "total_layer5_suspicion": 45
-    },
-    "explanation": null,
-    "timestamp": "2026-03-26T18:59:18.553065",
-    "scan_type": "url"
-  },
-  {
-    "url": "https://www.youtube.com/watch?v=aI53hL41QCg&list=PL5yoAnomp9SNNrCEJ2ogfwAdDX-tuYggF",
-    "verdict": "SAFE",
-    "confidence": 0.99,
-    "threat_score": 5,
-    "ai_result": {
-      "prediction": "Phishing",
-      "probabilities": {
-        "Benign": 0.33163002133369446,
-        "Phishing": 0.33828529715538025,
-        "Malware": 0.3300846517086029
-      },
-      "confidence": 0.33828529715538025,
-      "mode": "model",
-      "attention_weights": []
-    },
-    "vt_result": {
-      "malicious": 1,
-      "suspicious": 0,
-      "harmless": 64,
-      "undetected": 30,
-      "total_engines": 95,
-      "scan_url": "https://www.virustotal.com/gui/url/u-d30e1269f7bd941347a6b6259f8735882a0b21e6ca16c924517a83c421cc5922-a267ad1c/detection",
-      "threat_names": []
-    },
-    "gsb_result": {
-      "is_safe": true,
-      "threat_types": [],
-      "platform_types": []
-    },
-    "phishtank_result": {
-      "status": "unavailable",
-      "in_database": false,
-      "is_phish": false,
-      "verified": false,
-      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    "urlscan_result": {
-      "status": "ok",
-      "found": false,
-      "malicious": false,
-      "score": 0,
-      "report_url": "https://urlscan.io/search/#page.url%3A%22https%3A//www.youtube.com/watch%3Fv%3DaI53hL41QCg%26list%3DPL5yoAnomp9SNNrCEJ2ogfwAdDX-tuYggF%22"
-    },
-    "checkphish_result": {
-      "status": "not_configured",
-      "malicious": false,
-      "score": 0,
-      "message": "Set CHECKPHISH_API_KEY to enable this module"
-    },
-    "fusion_explanation": "Domain is on verified trusted list. No threat.",
-    "layer5_result": {
-      "page_title": " - YouTube",
-      "login_form_suspicion": 20,
-      "brand_impersonation_suspicion": 45,
-      "title_domain_mismatch_suspicion": 0,
-      "total_layer5_suspicion": 65
-    },
-    "explanation": null,
-    "timestamp": "2026-03-26T19:02:12.096652",
-    "scan_type": "url"
-  },
-  {
-    "url": "https://www.google.com/",
-    "verdict": "SAFE",
-    "confidence": 0.99,
-    "threat_score": 5,
-    "ai_result": {
-      "prediction": "Phishing",
-      "probabilities": {
-        "Benign": 0.3300471603870392,
-        "Phishing": 0.3396260142326355,
-        "Malware": 0.3303268551826477
-      },
-      "confidence": 0.3396260142326355,
-      "mode": "model",
-      "attention_weights": []
-    },
-    "vt_result": {
-      "malicious": 0,
-      "suspicious": 0,
-      "harmless": 69,
-      "undetected": 26,
-      "total_engines": 95,
-      "scan_url": "https://www.virustotal.com/gui/url/u-d0e196a0c25d35dd0a84593cbae0f38333aa58529936444ea26453eab28dfc86-d75efeb1/detection",
-      "threat_names": []
-    },
-    "gsb_result": {
-      "is_safe": true,
-      "threat_types": [],
-      "platform_types": []
-    },
-    "phishtank_result": {
-      "status": "unavailable",
-      "in_database": false,
-      "is_phish": false,
-      "verified": false,
-      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    "urlscan_result": {
-      "status": "ok",
-      "found": true,
-      "malicious": false,
-      "score": 0,
-      "categories": [],
-      "report_url": "https://urlscan.io/api/v1/result/019d2b85-e82b-71a8-8279-271a01669527/"
-    },
-    "checkphish_result": {
-      "status": "not_configured",
-      "malicious": false,
-      "score": 0,
-      "message": "Set CHECKPHISH_API_KEY to enable this module"
-    },
-    "fusion_explanation": "Domain is on verified trusted list. No threat.",
-    "layer5_result": {
-      "page_title": "Google",
-      "login_form_suspicion": 20,
-      "brand_impersonation_suspicion": 45,
-      "title_domain_mismatch_suspicion": 0,
-      "total_layer5_suspicion": 65
-    },
-    "explanation": null,
-    "timestamp": "2026-03-26T19:03:34.798740",
-    "scan_type": "url"
-  },
-  {
-    "url": "https://5678018.com:6899/",
-    "verdict": "PHISHING",
-    "confidence": 0.33932220935821533,
-    "threat_score": 70,
-    "ai_result": {
-      "prediction": "Phishing",
-      "probabilities": {
-        "Benign": 0.33296602964401245,
-        "Phishing": 0.33932220935821533,
-        "Malware": 0.327711820602417
-      },
-      "confidence": 0.33932220935821533,
-      "mode": "model",
-      "attention_weights": []
-    },
-    "vt_result": {
-      "malicious": 17,
-      "suspicious": 1,
-      "harmless": 48,
-      "undetected": 29,
-      "total_engines": 95,
-      "scan_url": "https://www.virustotal.com/gui/url/u-99551e909f4e9fd153ea62f9e0277a05a3f38754a939f4a9a319900a3e420a64-3d466044/detection",
-      "threat_names": []
-    },
-    "gsb_result": {
-      "is_safe": true,
-      "threat_types": [],
-      "platform_types": []
-    },
-    "phishtank_result": {
-      "status": "unavailable",
-      "in_database": false,
-      "is_phish": false,
-      "verified": false,
-      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    "urlscan_result": {
-      "status": "ok",
-      "found": false,
-      "malicious": false,
-      "score": 0,
-      "report_url": "https://urlscan.io/search/#page.url%3A%22https%3A//5678018.com%3A6899/%22"
-    },
-    "checkphish_result": {
-      "status": "not_configured",
-      "malicious": false,
-      "score": 0,
-      "message": "Set CHECKPHISH_API_KEY to enable this module"
-    },
-    "fusion_explanation": "Classifier output indicates Phishing with 33.93% confidence. Threat intelligence shows 0 benign (0.0%), 17 with threat signals (17.9%) out of 95 threat engines. Web safety validation did not identify direct threat matches. Domain age is 418 days, which increased the risk score by 10 points. Final decision: PHISHING.",
-    "layer5_result": {
-      "page_title": "",
-      "login_form_suspicion": 0,
-      "brand_impersonation_suspicion": 0,
-      "title_domain_mismatch_suspicion": 0,
-      "total_layer5_suspicion": 0
-    },
-    "explanation": null,
-    "timestamp": "2026-03-26T19:19:07.703230",
-    "scan_type": "url"
-  },
-  {
-    "url": "https://ums.lpu.in/lpuums/",
-    "verdict": "SAFE",
-    "confidence": 0.99,
-    "threat_score": 5,
-    "ai_result": {
-      "prediction": "Phishing",
-      "probabilities": {
-        "Benign": 0.3312000632286072,
-        "Phishing": 0.3402494490146637,
-        "Malware": 0.32855045795440674
-      },
-      "confidence": 0.3402494490146637,
-      "mode": "model",
-      "attention_weights": []
-    },
-    "vt_result": {
-      "malicious": 0,
-      "suspicious": 0,
-      "harmless": 62,
-      "undetected": 33,
-      "total_engines": 95,
-      "scan_url": "https://www.virustotal.com/gui/url/u-84a999222a7cca2fa7a02661667cbfe6be025f4d96c364bc01d2e0410214f192-3d9e7b7a/detection",
-      "threat_names": []
-    },
-    "gsb_result": {
-      "is_safe": true,
-      "threat_types": [],
-      "platform_types": []
-    },
-    "phishtank_result": {
-      "status": "unavailable",
-      "in_database": false,
-      "is_phish": false,
-      "verified": false,
-      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    "urlscan_result": {
-      "status": "ok",
-      "found": true,
-      "malicious": false,
-      "score": 0,
-      "categories": [],
-      "report_url": "https://urlscan.io/api/v1/result/019bf3cb-47de-712f-a4c8-18a5b92ff7f2/"
-    },
-    "checkphish_result": {
-      "status": "not_configured",
-      "malicious": false,
-      "score": 0,
-      "message": "Set CHECKPHISH_API_KEY to enable this module"
-    },
-    "fusion_explanation": "Domain is on verified trusted list. No threat.",
-    "layer5_result": {
-      "page_title": "\r\n\tUMS | Lovely Professional University | University Management System\r\n",
-      "login_form_suspicion": 55,
-      "brand_impersonation_suspicion": 45,
-      "title_domain_mismatch_suspicion": 0,
-      "total_layer5_suspicion": 100
-    },
-    "explanation": null,
-    "timestamp": "2026-03-26T19:19:57.514072",
-    "scan_type": "url"
-  },
-  {
-    "url": "https://github.com/Aayush-Ash/phishing-detection",
-    "verdict": "SAFE",
-    "confidence": 0.99,
-    "threat_score": 5,
-    "ai_result": {
-      "prediction": "Phishing",
-      "probabilities": {
-        "Benign": 0.33301886916160583,
-        "Phishing": 0.33580583333969116,
-        "Malware": 0.331175297498703
-      },
-      "confidence": 0.33580583333969116,
-      "mode": "model",
-      "attention_weights": []
-    },
-    "vt_result": {
-      "malicious": 0,
-      "suspicious": 0,
-      "harmless": 66,
-      "undetected": 29,
-      "total_engines": 95,
-      "scan_url": "https://www.virustotal.com/gui/url/u-76c11c8e9df8f7ea96a73a27d05baf04e6176024d5ed6d5acafc6e7a8a047e8a-d0563b0b/detection",
-      "threat_names": []
-    },
-    "gsb_result": {
-      "is_safe": true,
-      "threat_types": [],
-      "platform_types": []
-    },
-    "phishtank_result": {
-      "status": "unavailable",
-      "in_database": false,
-      "is_phish": false,
-      "verified": false,
-      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    "urlscan_result": {
-      "status": "ok",
-      "found": false,
-      "malicious": false,
-      "score": 0,
-      "report_url": "https://urlscan.io/search/#page.url%3A%22https%3A//github.com/Aayush-Ash/phishing-detection%22"
-    },
-    "checkphish_result": {
-      "status": "not_configured",
-      "malicious": false,
-      "score": 0,
-      "message": "Set CHECKPHISH_API_KEY to enable this module"
-    },
-    "fusion_explanation": "Domain is on verified trusted list. No threat.",
-    "layer5_result": {
-      "page_title": "GitHub - Aayush-Ash/phishing-detection \u00b7 GitHub",
-      "login_form_suspicion": 20,
-      "brand_impersonation_suspicion": 45,
-      "title_domain_mismatch_suspicion": 0,
-      "total_layer5_suspicion": 65
-    },
-    "explanation": null,
-    "timestamp": "2026-03-26T19:47:00.690947",
-    "scan_type": "url"
-  },
-  {
-    "url": "https://google.com",
-    "verdict": "SAFE",
-    "confidence": 0.99,
-    "threat_score": 5,
-    "ai_result": {
-      "prediction": "Phishing",
-      "probabilities": {
-        "Benign": 0.32953861355781555,
-        "Phishing": 0.34090834856033325,
-        "Malware": 0.32955309748649597
-      },
-      "confidence": 0.34090834856033325,
-      "mode": "model",
-      "attention_weights": []
-    },
-    "vt_result": {
-      "malicious": 0,
-      "suspicious": 0,
-      "harmless": 70,
-      "undetected": 25,
-      "total_engines": 95,
-      "scan_url": "https://www.virustotal.com/gui/url/u-9d116b1b0c1200ca75016e4c010bc94836366881b021a658ea7f8548b6543c1e-ffeed411/detection",
-      "threat_names": []
-    },
-    "gsb_result": {
-      "is_safe": true,
-      "threat_types": [],
-      "platform_types": []
-    },
-    "phishtank_result": {
-      "status": "unavailable",
-      "in_database": false,
-      "is_phish": false,
-      "verified": false,
-      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    "urlscan_result": {
-      "status": "ok",
-      "found": true,
-      "malicious": false,
-      "score": 0,
-      "categories": [],
-      "report_url": "https://urlscan.io/api/v1/result/019d2b62-6bd6-7115-adf8-4e50975b7d18/"
-    },
-    "checkphish_result": {
-      "status": "not_configured",
-      "malicious": false,
-      "score": 0,
-      "message": "Set CHECKPHISH_API_KEY to enable this module"
-    },
-    "fusion_explanation": "Domain is on verified trusted list. No threat.",
-    "layer5_result": {
-      "page_title": "Google",
-      "login_form_suspicion": 20,
-      "brand_impersonation_suspicion": 45,
-      "title_domain_mismatch_suspicion": 0,
-      "total_layer5_suspicion": 65
-    },
-    "explanation": null,
-    "timestamp": "2026-03-26T20:02:59.356612",
-    "scan_type": "url"
-  },
-  {
-    "url": "https://github.com/Aayush-Ash/phishing-detection",
-    "verdict": "SAFE",
-    "confidence": 0.99,
-    "threat_score": 5,
-    "ai_result": {
-      "prediction": "Phishing",
-      "probabilities": {
-        "Benign": 0.33301886916160583,
-        "Phishing": 0.33580583333969116,
-        "Malware": 0.331175297498703
-      },
-      "confidence": 0.33580583333969116,
-      "mode": "model",
-      "attention_weights": []
-    },
-    "vt_result": {
-      "malicious": 0,
-      "suspicious": 0,
-      "harmless": 65,
-      "undetected": 30,
-      "total_engines": 95,
-      "scan_url": "https://www.virustotal.com/gui/url/u-76c11c8e9df8f7ea96a73a27d05baf04e6176024d5ed6d5acafc6e7a8a047e8a-23f2ec7a/detection",
-      "threat_names": []
-    },
-    "gsb_result": {
-      "is_safe": true,
-      "threat_types": [],
-      "platform_types": []
-    },
-    "phishtank_result": {
-      "status": "unavailable",
-      "in_database": false,
-      "is_phish": false,
-      "verified": false,
-      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    "urlscan_result": {
-      "status": "ok",
-      "found": false,
-      "malicious": false,
-      "score": 0,
-      "report_url": "https://urlscan.io/search/#page.url%3A%22https%3A//github.com/Aayush-Ash/phishing-detection%22"
-    },
-    "checkphish_result": {
-      "status": "not_configured",
-      "malicious": false,
-      "score": 0,
-      "message": "Set CHECKPHISH_API_KEY to enable this module"
-    },
-    "fusion_explanation": "Domain is on verified trusted list. No threat.",
-    "layer5_result": {
-      "page_title": "GitHub - Aayush-Ash/phishing-detection \u00b7 GitHub",
-      "login_form_suspicion": 20,
-      "brand_impersonation_suspicion": 45,
-      "title_domain_mismatch_suspicion": 0,
-      "total_layer5_suspicion": 65
-    },
-    "explanation": null,
-    "timestamp": "2026-03-27T04:49:28.508949",
-    "scan_type": "url"
-  },
-  {
-    "url": "https://www.youtube.com/",
-    "verdict": "SAFE",
-    "confidence": 0.99,
-    "threat_score": 5,
-    "ai_result": {
-      "prediction": "Phishing",
-      "probabilities": {
-        "Benign": 0.3306442201137543,
-        "Phishing": 0.33727630972862244,
-        "Malware": 0.33207952976226807
-      },
-      "confidence": 0.33727630972862244,
-      "mode": "model",
-      "attention_weights": []
-    },
-    "vt_result": {
-      "malicious": 1,
-      "suspicious": 0,
-      "harmless": 67,
-      "undetected": 27,
-      "total_engines": 95,
-      "scan_url": "https://www.virustotal.com/gui/url/u-dbae2d0204aa489e234eb2f903a0127b17c712386428cab12b86c5f68aa75867-05a5e77f/detection",
-      "threat_names": []
-    },
-    "gsb_result": {
-      "is_safe": true,
-      "threat_types": [],
-      "platform_types": []
-    },
-    "phishtank_result": {
-      "status": "unavailable",
-      "in_database": false,
-      "is_phish": false,
-      "verified": false,
-      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    "urlscan_result": {
-      "status": "ok",
-      "found": true,
-      "malicious": false,
-      "score": 0,
-      "categories": [],
-      "report_url": "https://urlscan.io/api/v1/result/019d2da2-0002-742a-beeb-8b67c7f6180a/"
-    },
-    "checkphish_result": {
-      "status": "not_configured",
-      "malicious": false,
-      "score": 0,
-      "message": "Set CHECKPHISH_API_KEY to enable this module"
-    },
-    "fusion_explanation": "Domain is on verified trusted list. No threat.",
-    "layer5_result": {
-      "page_title": "YouTube",
-      "login_form_suspicion": 20,
-      "brand_impersonation_suspicion": 45,
-      "title_domain_mismatch_suspicion": 0,
-      "total_layer5_suspicion": 65
-    },
-    "explanation": null,
-    "timestamp": "2026-03-27T05:00:46.112600",
-    "scan_type": "url"
-  },
-  {
-    "url": "https://ums.lpu.in/lpuums/",
-    "verdict": "SAFE",
-    "confidence": 1.0,
-    "threat_score": 0,
-    "ai_result": {
-      "prediction": "Phishing",
-      "probabilities": {
-        "Benign": 0.3312000632286072,
-        "Phishing": 0.3402494490146637,
-        "Malware": 0.32855045795440674
-      },
-      "confidence": 0.3402494490146637,
-      "mode": "model",
-      "attention_weights": []
-    },
-    "vt_result": {
-      "malicious": 0,
-      "suspicious": 0,
-      "harmless": 63,
-      "undetected": 32,
-      "total_engines": 95,
-      "scan_url": "https://www.virustotal.com/gui/url/u-84a999222a7cca2fa7a02661667cbfe6be025f4d96c364bc01d2e0410214f192-9a9cdb26/detection",
-      "threat_names": []
-    },
-    "gsb_result": {
-      "is_safe": true,
-      "threat_types": [],
-      "platform_types": []
-    },
-    "phishtank_result": {
-      "status": "unavailable",
-      "in_database": false,
-      "is_phish": false,
-      "verified": false,
-      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    "urlscan_result": {
-      "status": "ok",
-      "found": true,
-      "malicious": false,
-      "score": 0,
-      "categories": [],
-      "report_url": "https://urlscan.io/api/v1/result/019bf3cb-47de-712f-a4c8-18a5b92ff7f2/"
-    },
-    "checkphish_result": {
-      "status": "not_configured",
-      "malicious": false,
-      "score": 0,
-      "message": "Set CHECKPHISH_API_KEY to enable this module"
-    },
-    "fusion_explanation": "Domain is on verified trusted list. No threat.",
-    "layer5_result": {
-      "page_title": "\r\n\tUMS | Lovely Professional University | University Management System\r\n",
-      "login_form_suspicion": 20,
-      "brand_impersonation_suspicion": 45,
-      "title_domain_mismatch_suspicion": 0,
-      "total_layer5_suspicion": 65
-    },
-    "explanation": null,
-    "timestamp": "2026-03-27T05:41:03.973142",
-    "scan_type": "url"
-  },
-  {
-    "url": "https://github.com/Aayush-Ash/phishing-detection",
-    "verdict": "SAFE",
-    "confidence": 1.0,
-    "threat_score": 0,
-    "ai_result": {
-      "prediction": "Phishing",
-      "probabilities": {
-        "Benign": 0.33301886916160583,
-        "Phishing": 0.33580583333969116,
-        "Malware": 0.331175297498703
-      },
-      "confidence": 0.33580583333969116,
-      "mode": "model",
-      "attention_weights": []
-    },
-    "vt_result": {
-      "malicious": 0,
-      "suspicious": 0,
-      "harmless": 67,
-      "undetected": 28,
-      "total_engines": 95,
-      "scan_url": "https://www.virustotal.com/gui/url/u-76c11c8e9df8f7ea96a73a27d05baf04e6176024d5ed6d5acafc6e7a8a047e8a-e3d77f25/detection",
-      "threat_names": []
-    },
-    "gsb_result": {
-      "is_safe": true,
-      "threat_types": [],
-      "platform_types": []
-    },
-    "phishtank_result": {
-      "status": "unavailable",
-      "in_database": false,
-      "is_phish": false,
-      "verified": false,
-      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    "urlscan_result": {
-      "status": "ok",
-      "found": false,
-      "malicious": false,
-      "score": 0,
-      "report_url": "https://urlscan.io/search/#page.url%3A%22https%3A//github.com/Aayush-Ash/phishing-detection%22"
-    },
-    "checkphish_result": {
-      "status": "not_configured",
-      "malicious": false,
-      "score": 0,
-      "message": "Set CHECKPHISH_API_KEY to enable this module"
-    },
-    "fusion_explanation": "Domain is on verified trusted list. No threat.",
-    "layer5_result": {
-      "page_title": "",
-      "login_form_suspicion": 0,
-      "brand_impersonation_suspicion": 0,
-      "title_domain_mismatch_suspicion": 0,
-      "total_layer5_suspicion": 0
-    },
-    "explanation": null,
-    "timestamp": "2026-03-27T06:06:37.866179",
-    "scan_type": "url"
-  },
-  {
-    "url": "https://sdssdsdsds.onrender.com/",
-    "verdict": "LOW RISK",
-    "confidence": 0.33854350447654724,
-    "threat_score": 30,
-    "ai_result": {
-      "prediction": "Phishing",
-      "probabilities": {
-        "Benign": 0.3305482864379883,
-        "Phishing": 0.33854350447654724,
-        "Malware": 0.3309081494808197
-      },
-      "confidence": 0.33854350447654724,
-      "mode": "model",
-      "attention_weights": []
-    },
-    "vt_result": {
-      "malicious": 15,
-      "suspicious": 0,
-      "harmless": 51,
-      "undetected": 29,
-      "total_engines": 95,
-      "scan_url": "https://www.virustotal.com/gui/url/u-27d278d7210cae66dcfdad15becbdcf64151459478dfdf5b70154e9dd860cd9c-0402cbf7/detection",
-      "threat_names": []
-    },
-    "gsb_result": {
-      "is_safe": false,
-      "threat_types": [
-        "SOCIAL_ENGINEERING"
-      ],
-      "platform_types": []
-    },
-    "phishtank_result": {
-      "status": "unavailable",
-      "in_database": false,
-      "is_phish": false,
-      "verified": false,
-      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    "urlscan_result": {
-      "status": "ok",
-      "found": true,
-      "malicious": false,
-      "score": 0,
-      "categories": [],
-      "report_url": "https://urlscan.io/api/v1/result/019d2c9d-4c54-74a9-addb-407b7d56dd04/"
-    },
-    "checkphish_result": {
-      "status": "not_configured",
-      "malicious": false,
-      "score": 0,
-      "message": "Set CHECKPHISH_API_KEY to enable this module"
-    },
-    "fusion_explanation": "Classifier output indicates Phishing with 33.85% confidence. Threat intelligence shows 0 benign (0.0%), 15 with threat signals (15.8%) out of 95 threat engines. Web safety validation identified threat indicators. Domain age is 4017 days, which reduced the risk score by 20 points. Final decision: LOW RISK.",
-    "layer5_result": {
-      "page_title": "Service Suspended",
-      "login_form_suspicion": 0,
-      "brand_impersonation_suspicion": 0,
-      "title_domain_mismatch_suspicion": 0,
-      "total_layer5_suspicion": 0
-    },
-    "explanation": null,
-    "timestamp": "2026-03-27T06:07:22.097774",
-    "scan_type": "url"
-  },
-  {
-    "url": "https://sdssdsdsds.onrender.com/",
-    "verdict": "LOW RISK",
-    "confidence": 0.33854350447654724,
-    "threat_score": 30,
-    "ai_result": {
-      "prediction": "Phishing",
-      "probabilities": {
-        "Benign": 0.3305482864379883,
-        "Phishing": 0.33854350447654724,
-        "Malware": 0.3309081494808197
-      },
-      "confidence": 0.33854350447654724,
-      "mode": "model",
-      "attention_weights": []
-    },
-    "vt_result": {
-      "malicious": 15,
-      "suspicious": 0,
-      "harmless": 51,
-      "undetected": 29,
-      "total_engines": 95,
-      "scan_url": "https://www.virustotal.com/gui/url/u-27d278d7210cae66dcfdad15becbdcf64151459478dfdf5b70154e9dd860cd9c-0402cbf7/detection",
-      "threat_names": []
-    },
-    "gsb_result": {
-      "is_safe": false,
-      "threat_types": [
-        "SOCIAL_ENGINEERING"
-      ],
-      "platform_types": []
-    },
-    "phishtank_result": {
-      "status": "unavailable",
-      "in_database": false,
-      "is_phish": false,
-      "verified": false,
-      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    "urlscan_result": {
-      "status": "ok",
-      "found": true,
-      "malicious": false,
-      "score": 0,
-      "categories": [],
-      "report_url": "https://urlscan.io/api/v1/result/019d2c9d-4c54-74a9-addb-407b7d56dd04/"
-    },
-    "checkphish_result": {
-      "status": "not_configured",
-      "malicious": false,
-      "score": 0,
-      "message": "Set CHECKPHISH_API_KEY to enable this module"
-    },
-    "fusion_explanation": "Classifier output indicates Phishing with 33.85% confidence. Threat intelligence shows 0 benign (0.0%), 15 with threat signals (15.8%) out of 95 threat engines. Web safety validation identified threat indicators. Domain age is 4017 days, which reduced the risk score by 20 points. Final decision: LOW RISK.",
-    "layer5_result": {
-      "page_title": "Service Suspended",
-      "login_form_suspicion": 0,
-      "brand_impersonation_suspicion": 0,
-      "title_domain_mismatch_suspicion": 0,
-      "total_layer5_suspicion": 0
-    },
-    "explanation": null,
-    "timestamp": "2026-03-27T06:07:25.631225",
-    "scan_type": "url"
-  },
-  {
-    "url": "https://sdssdsdsds.onrender.com/",
-    "verdict": "LOW RISK",
-    "confidence": 0.33854350447654724,
-    "threat_score": 30,
-    "ai_result": {
-      "prediction": "Phishing",
-      "probabilities": {
-        "Benign": 0.3305482864379883,
-        "Phishing": 0.33854350447654724,
-        "Malware": 0.3309081494808197
-      },
-      "confidence": 0.33854350447654724,
-      "mode": "model",
-      "attention_weights": []
-    },
-    "vt_result": {
-      "malicious": 15,
-      "suspicious": 0,
-      "harmless": 51,
-      "undetected": 29,
-      "total_engines": 95,
-      "scan_url": "https://www.virustotal.com/gui/url/u-27d278d7210cae66dcfdad15becbdcf64151459478dfdf5b70154e9dd860cd9c-0402cbf7/detection",
-      "threat_names": []
-    },
-    "gsb_result": {
-      "is_safe": false,
-      "threat_types": [
-        "SOCIAL_ENGINEERING"
-      ],
-      "platform_types": []
-    },
-    "phishtank_result": {
-      "status": "unavailable",
-      "in_database": false,
-      "is_phish": false,
-      "verified": false,
-      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    "urlscan_result": {
-      "status": "ok",
-      "found": true,
-      "malicious": false,
-      "score": 0,
-      "categories": [],
-      "report_url": "https://urlscan.io/api/v1/result/019d2c9d-4c54-74a9-addb-407b7d56dd04/"
-    },
-    "checkphish_result": {
-      "status": "not_configured",
-      "malicious": false,
-      "score": 0,
-      "message": "Set CHECKPHISH_API_KEY to enable this module"
-    },
-    "fusion_explanation": "Classifier output indicates Phishing with 33.85% confidence. Threat intelligence shows 0 benign (0.0%), 15 with threat signals (15.8%) out of 95 threat engines. Web safety validation identified threat indicators. Domain age is 4017 days, which reduced the risk score by 20 points. Final decision: LOW RISK.",
-    "layer5_result": {
-      "page_title": "",
-      "login_form_suspicion": 0,
-      "brand_impersonation_suspicion": 0,
-      "title_domain_mismatch_suspicion": 0,
-      "total_layer5_suspicion": 0
-    },
-    "explanation": null,
-    "timestamp": "2026-03-27T06:07:28.029577",
-    "scan_type": "url"
-  },
-  {
-    "url": "https://bhdcrenditienlinea.iceiy.com/",
-    "verdict": "LOW RISK",
-    "confidence": 0.3373231291770935,
-    "threat_score": 30,
-    "ai_result": {
-      "prediction": "Phishing",
-      "probabilities": {
-        "Benign": 0.33132824301719666,
-        "Phishing": 0.3373231291770935,
-        "Malware": 0.3313486576080322
-      },
-      "confidence": 0.3373231291770935,
-      "mode": "model",
-      "attention_weights": []
-    },
-    "vt_result": {
-      "malicious": 12,
-      "suspicious": 1,
-      "harmless": 52,
-      "undetected": 30,
-      "total_engines": 95,
-      "scan_url": "https://www.virustotal.com/gui/url/u-2a5f815057a9c97995113682ed2382c6b2ec961a679586d408031bf2ad2a9d0b-c2696f33/detection",
-      "threat_names": []
-    },
-    "gsb_result": {
-      "is_safe": true,
-      "threat_types": [],
-      "platform_types": []
-    },
-    "phishtank_result": {
-      "status": "unavailable",
-      "in_database": false,
-      "is_phish": false,
-      "verified": false,
-      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    "urlscan_result": {
-      "status": "ok",
-      "found": false,
-      "malicious": false,
-      "score": 0,
-      "report_url": "https://urlscan.io/search/#page.url%3A%22https%3A//bhdcrenditienlinea.iceiy.com/%22"
-    },
-    "checkphish_result": {
-      "status": "not_configured",
-      "malicious": false,
-      "score": 0,
-      "message": "Set CHECKPHISH_API_KEY to enable this module"
-    },
-    "fusion_explanation": "Classifier output indicates Phishing with 33.73% confidence. Threat intelligence shows 0 benign (0.0%), 12 with threat signals (12.6%) out of 95 threat engines. Web safety validation did not identify direct threat matches. Domain age is 1937 days, which reduced the risk score by 20 points. Final decision: LOW RISK.",
-    "layer5_result": {
-      "page_title": "",
-      "login_form_suspicion": 0,
-      "brand_impersonation_suspicion": 0,
-      "title_domain_mismatch_suspicion": 0,
-      "total_layer5_suspicion": 0
-    },
-    "explanation": null,
-    "timestamp": "2026-03-27T06:08:05.474314",
-    "scan_type": "url"
-  },
-  {
     "url": "https://allegro.pl-6969.sbs",
     "verdict": "PHISHING",
     "confidence": 0.33778494596481323,
@@ -3385,6 +2066,1649 @@
       "issuer": "Let's Encrypt"
     },
     "timestamp": "2026-04-15T09:22:58.443249",
+    "scan_type": "url"
+  },
+  {
+    "url": "https://vtfkbs.cn/",
+    "verdict": "SAFE",
+    "confidence": 0.95,
+    "threat_score": 12,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.95,
+        "Phishing": 0.037500000000000006,
+        "Malware": 0.0125
+      },
+      "confidence": 0.95,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 7,
+      "suspicious": 0,
+      "harmless": 50,
+      "undetected": 34,
+      "total_engines": 91,
+      "scan_url": "https://www.virustotal.com/gui/url/u-c569c38c56e162705ed3c8fa2be7214514002cbd7a41d5d6dc6fba75018c0b27-b7044f1e/detection",
+      "threat_names": []
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": []
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": true,
+      "malicious": false,
+      "score": 0,
+      "categories": [],
+      "report_url": "https://urlscan.io/api/v1/result/019d8fde-93d9-760e-86f0-406c9baf9e4e/",
+      "screenshot_url": "https://urlscan.io/screenshots/019d8fde-93d9-760e-86f0-406c9baf9e4e.png",
+      "brand": null,
+      "server": "cloudflare"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Classifier output indicates Benign with 95.00% confidence. Threat intelligence shows 0 benign (0.0%), 7 with threat signals (7.7%) out of 91 threat engines. Web safety validation did not identify direct threat matches. Domain age is 345 days. Final decision: SAFE.",
+    "layer5_result": {
+      "page_title": "\u4f01\u696d\u60c5\u5831\uff5c\u30bd\u30cb\u30fc\u9280\u884c\uff08\u30cd\u30c3\u30c8\u9280\u884c\uff09",
+      "login_form_suspicion": 0,
+      "brand_impersonation_suspicion": 45,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 45
+    },
+    "explanation": null,
+    "screenshot_url": "https://urlscan.io/screenshots/019d8fde-93d9-760e-86f0-406c9baf9e4e.png",
+    "domain_age": 345,
+    "ssl_result": {
+      "valid": true,
+      "self_signed": false,
+      "domain_match": true,
+      "issuer": "Let's Encrypt"
+    },
+    "timestamp": "2026-04-16T05:57:48.351064",
+    "scan_type": "url"
+  },
+  {
+    "url": "https://dsqczv.cn/",
+    "verdict": "SAFE",
+    "confidence": 0.95,
+    "threat_score": 12,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.95,
+        "Phishing": 0.037500000000000006,
+        "Malware": 0.0125
+      },
+      "confidence": 0.95,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 7,
+      "suspicious": 0,
+      "harmless": 51,
+      "undetected": 33,
+      "total_engines": 91,
+      "scan_url": "https://www.virustotal.com/gui/url/u-f05d7e6d3c71740dd131ea6bc0135544c6db7c6dc68462e1f873f6a8d0727d64-4f1c3ab4/detection",
+      "threat_names": []
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": []
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": true,
+      "malicious": false,
+      "score": 0,
+      "categories": [],
+      "report_url": "https://urlscan.io/api/v1/result/019d8fde-6c82-74c7-abdf-c18e3bfe9250/",
+      "screenshot_url": "https://urlscan.io/screenshots/019d8fde-6c82-74c7-abdf-c18e3bfe9250.png",
+      "brand": null,
+      "server": "cloudflare"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Classifier output indicates Benign with 95.00% confidence. Threat intelligence shows 0 benign (0.0%), 7 with threat signals (7.7%) out of 91 threat engines. Web safety validation did not identify direct threat matches. Domain age is 342 days. Final decision: SAFE.",
+    "layer5_result": {
+      "page_title": "\u4f01\u696d\u60c5\u5831\uff5c\u30bd\u30cb\u30fc\u9280\u884c\uff08\u30cd\u30c3\u30c8\u9280\u884c\uff09",
+      "login_form_suspicion": 0,
+      "brand_impersonation_suspicion": 45,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 45
+    },
+    "explanation": null,
+    "screenshot_url": "https://urlscan.io/screenshots/019d8fde-6c82-74c7-abdf-c18e3bfe9250.png",
+    "domain_age": 342,
+    "ssl_result": {
+      "valid": true,
+      "self_signed": false,
+      "domain_match": true,
+      "issuer": "Let's Encrypt"
+    },
+    "timestamp": "2026-04-16T05:58:24.140495",
+    "scan_type": "url"
+  },
+  {
+    "url": "https://apps-suitetrezo.wixstudio.com/us-en",
+    "verdict": "LOW RISK",
+    "confidence": 0.95,
+    "threat_score": 27,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.95,
+        "Phishing": 0.037500000000000006,
+        "Malware": 0.0125
+      },
+      "confidence": 0.95,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 6,
+      "suspicious": 0,
+      "harmless": 53,
+      "undetected": 32,
+      "total_engines": 91,
+      "scan_url": "https://www.virustotal.com/gui/url/u-a83e4fbdef7ff14b932612186d874dde378f0afb83a5d57f1658bd13aa412e0c-74dff10e/detection",
+      "threat_names": []
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": []
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": true,
+      "malicious": false,
+      "score": 0,
+      "categories": [],
+      "report_url": "https://urlscan.io/api/v1/result/019d94a3-60b9-734f-98cc-e9efa95323fc/",
+      "screenshot_url": "https://urlscan.io/screenshots/019d94a3-60b9-734f-98cc-e9efa95323fc.png",
+      "brand": null,
+      "server": "Pepyaka"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Classifier output indicates Benign with 95.00% confidence. Threat intelligence shows 0 benign (0.0%), 6 with threat signals (6.6%) out of 91 threat engines. Web safety validation did not identify direct threat matches. Domain age is 3406 days, which reduced the risk score by 20 points. Final decision: LOW RISK.",
+    "layer5_result": {
+      "page_title": "Official Trezor\u2122 Suite App \u2014 Desktop & Web App for Hardware",
+      "login_form_suspicion": 0,
+      "brand_impersonation_suspicion": 45,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 45
+    },
+    "explanation": null,
+    "screenshot_url": "https://urlscan.io/screenshots/019d94a3-60b9-734f-98cc-e9efa95323fc.png",
+    "domain_age": 3406,
+    "ssl_result": {
+      "valid": true,
+      "self_signed": false,
+      "domain_match": false,
+      "issuer": "Let's Encrypt"
+    },
+    "timestamp": "2026-04-16T05:59:22.911639",
+    "scan_type": "url"
+  },
+  {
+    "url": "https://netflixnm.com/",
+    "verdict": "SUSPICIOUS",
+    "confidence": 0.65,
+    "threat_score": 40,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.65,
+        "Phishing": 0.26249999999999996,
+        "Malware": 0.0875
+      },
+      "confidence": 0.65,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 16,
+      "suspicious": 1,
+      "harmless": 47,
+      "undetected": 27,
+      "total_engines": 91,
+      "scan_url": "https://www.virustotal.com/gui/url/u-b77161b2d3a2c6978617aea1098677e324ef3f1f9ed5847b5ac5c22e860c9e0f-4ac10385/detection",
+      "threat_names": []
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": []
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": false,
+      "malicious": false,
+      "score": 0,
+      "report_url": "https://urlscan.io/search/#page.url%3A%22https%3A//netflixnm.com/%22"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Classifier output indicates Benign with 65.00% confidence. Threat intelligence shows 0 benign (0.0%), 16 with threat signals (17.6%) out of 91 threat engines. Web safety validation did not identify direct threat matches. Domain age is 1342 days, which reduced the risk score by 20 points. Final decision: SUSPICIOUS.",
+    "layer5_result": {
+      "page_title": "",
+      "login_form_suspicion": 0,
+      "brand_impersonation_suspicion": 0,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 0
+    },
+    "explanation": null,
+    "screenshot_url": null,
+    "domain_age": 1342,
+    "ssl_result": {
+      "valid": null,
+      "self_signed": false,
+      "domain_match": false,
+      "error": "timeout"
+    },
+    "timestamp": "2026-04-16T06:00:53.472720",
+    "scan_type": "url"
+  },
+  {
+    "url": "https://ums.lpu.in/lpuums/",
+    "verdict": "SAFE",
+    "confidence": 1.0,
+    "threat_score": 0,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.95,
+        "Phishing": 0.037500000000000006,
+        "Malware": 0.0125
+      },
+      "confidence": 0.95,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 59,
+      "undetected": 32,
+      "total_engines": 91,
+      "scan_url": "https://www.virustotal.com/gui/url/u-84a999222a7cca2fa7a02661667cbfe6be025f4d96c364bc01d2e0410214f192-04c98a24/detection",
+      "threat_names": []
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": []
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": true,
+      "malicious": false,
+      "score": 0,
+      "categories": [],
+      "report_url": "https://urlscan.io/api/v1/result/019bf3cb-47de-712f-a4c8-18a5b92ff7f2/",
+      "screenshot_url": "https://urlscan.io/screenshots/019bf3cb-47de-712f-a4c8-18a5b92ff7f2.png",
+      "brand": null,
+      "server": "Microsoft-IIS/10.0"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Domain is on verified trusted list. No threat.",
+    "layer5_result": {
+      "page_title": "\r\n\tUMS | Lovely Professional University | University Management System\r\n",
+      "login_form_suspicion": 20,
+      "brand_impersonation_suspicion": 45,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 65
+    },
+    "explanation": null,
+    "screenshot_url": "https://urlscan.io/screenshots/019bf3cb-47de-712f-a4c8-18a5b92ff7f2.png",
+    "domain_age": 0,
+    "ssl_result": {
+      "valid": true,
+      "self_signed": false,
+      "domain_match": false,
+      "issuer": "DigiCert Inc"
+    },
+    "timestamp": "2026-04-16T06:02:21.223907",
+    "scan_type": "url"
+  },
+  {
+    "url": "https://prod1-stpmex.sbs/",
+    "verdict": "SUSPICIOUS",
+    "confidence": 0.95,
+    "threat_score": 65,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.95,
+        "Phishing": 0.037500000000000006,
+        "Malware": 0.0125
+      },
+      "confidence": 0.95,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 13,
+      "suspicious": 0,
+      "harmless": 49,
+      "undetected": 29,
+      "total_engines": 91,
+      "scan_url": "https://www.virustotal.com/gui/url/u-e9818d1e6a062d25d9b2604999473646266d72b6dd0586234115a87f7bfd68a6-7b02719d/detection",
+      "threat_names": []
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": []
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": true,
+      "malicious": false,
+      "score": 0,
+      "categories": [],
+      "report_url": "https://urlscan.io/api/v1/result/019d944c-9389-700c-88b5-b64f07256b4a/",
+      "screenshot_url": "https://urlscan.io/screenshots/019d944c-9389-700c-88b5-b64f07256b4a.png",
+      "brand": null,
+      "server": "cloudflare"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Classifier output indicates Benign with 95.00% confidence. Threat intelligence shows 0 benign (0.0%), 13 with threat signals (14.3%) out of 91 threat engines. Web safety validation did not identify direct threat matches. Domain age is 1 days, which increased the risk score by 50 points. Final decision: SUSPICIOUS.",
+    "layer5_result": {
+      "page_title": "Attention Required! | Cloudflare",
+      "login_form_suspicion": 0,
+      "brand_impersonation_suspicion": 0,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 0
+    },
+    "explanation": null,
+    "screenshot_url": "https://urlscan.io/screenshots/019d944c-9389-700c-88b5-b64f07256b4a.png",
+    "domain_age": 1,
+    "ssl_result": {
+      "valid": true,
+      "self_signed": false,
+      "domain_match": true,
+      "issuer": "Let's Encrypt"
+    },
+    "timestamp": "2026-04-16T06:03:42.230463",
+    "scan_type": "url"
+  },
+  {
+    "url": "https://allegrolokalnie.9080771.cfd",
+    "verdict": "MALWARE",
+    "confidence": 0.7000000000000001,
+    "threat_score": 90,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.7000000000000001,
+        "Phishing": 0.225,
+        "Malware": 0.07500000000000001
+      },
+      "confidence": 0.7000000000000001,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 20,
+      "suspicious": 3,
+      "harmless": 41,
+      "undetected": 27,
+      "total_engines": 91,
+      "scan_url": "https://www.virustotal.com/gui/url/u-0f9fde330f09644bdc49c9e018bf8b107b78b9eedf40386e99979a62296c803d-1468dcf1/detection",
+      "threat_names": []
+    },
+    "gsb_result": {
+      "is_safe": false,
+      "threat_types": [
+        "SOCIAL_ENGINEERING"
+      ],
+      "platform_types": []
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": false,
+      "malicious": false,
+      "score": 0,
+      "report_url": "https://urlscan.io/search/#page.url%3A%22https%3A//allegrolokalnie.9080771.cfd%22"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Classifier output indicates Benign with 70.00% confidence. Threat intelligence shows 0 benign (0.0%), 20 with threat signals (22.0%) out of 91 threat engines. Web safety validation identified threat indicators. Final decision: MALWARE.",
+    "layer5_result": {
+      "page_title": "",
+      "login_form_suspicion": 0,
+      "brand_impersonation_suspicion": 0,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 0
+    },
+    "explanation": null,
+    "screenshot_url": null,
+    "domain_age": 0,
+    "ssl_result": {
+      "valid": null,
+      "self_signed": false,
+      "domain_match": false,
+      "error": "[Errno 11001] getaddrinfo failed"
+    },
+    "timestamp": "2026-04-16T06:04:16.740758",
+    "scan_type": "url"
+  },
+  {
+    "url": "https://live-global-desktop.wixstudio.com/desktop",
+    "verdict": "SUSPICIOUS",
+    "confidence": 0.95,
+    "threat_score": 42,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.95,
+        "Phishing": 0.037500000000000006,
+        "Malware": 0.0125
+      },
+      "confidence": 0.95,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 11,
+      "suspicious": 0,
+      "harmless": 50,
+      "undetected": 30,
+      "total_engines": 91,
+      "scan_url": "https://www.virustotal.com/gui/url/u-98eb358268d9f6ae644a3b17c3863b5c1b7671af7c31c0e04d59c87d9c2fb190-80db764c/detection",
+      "threat_names": []
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": []
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": true,
+      "malicious": false,
+      "score": 0,
+      "categories": [],
+      "report_url": "https://urlscan.io/api/v1/result/019d94e0-22ec-741e-ac77-f940c89c6c9d/",
+      "screenshot_url": "https://urlscan.io/screenshots/019d94e0-22ec-741e-ac77-f940c89c6c9d.png",
+      "brand": null,
+      "server": "Pepyaka"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Classifier output indicates Benign with 95.00% confidence. Threat intelligence shows 0 benign (0.0%), 11 with threat signals (12.1%) out of 91 threat engines. Web safety validation did not identify direct threat matches. Domain age is 3406 days, which reduced the risk score by 20 points. Final decision: SUSPICIOUS.",
+    "layer5_result": {
+      "page_title": "404 Error: Page Not Found | Wix Studio",
+      "login_form_suspicion": 0,
+      "brand_impersonation_suspicion": 45,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 45
+    },
+    "explanation": null,
+    "screenshot_url": "https://urlscan.io/screenshots/019d94e0-22ec-741e-ac77-f940c89c6c9d.png",
+    "domain_age": 3406,
+    "ssl_result": {
+      "valid": true,
+      "self_signed": false,
+      "domain_match": false,
+      "issuer": "Let's Encrypt"
+    },
+    "timestamp": "2026-04-16T06:19:21.625022",
+    "scan_type": "url"
+  },
+  {
+    "url": "https://prod1-stpmex.xyz/login-code.html",
+    "verdict": "SUSPICIOUS",
+    "confidence": 0.65,
+    "threat_score": 100,
+    "ai_result": {
+      "prediction": "Phishing",
+      "probabilities": {
+        "Benign": 0.26999999999999996,
+        "Phishing": 0.65,
+        "Malware": 0.07999999999999996
+      },
+      "confidence": 0.65,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 10,
+      "suspicious": 1,
+      "harmless": 49,
+      "undetected": 31,
+      "total_engines": 91,
+      "scan_url": "https://www.virustotal.com/gui/url/u-9baf76b2431d205e7aef41c7a7430b35d7bda96ec7b939ccf842eb747c02a393-a48dee4f/detection",
+      "threat_names": []
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": []
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": true,
+      "malicious": false,
+      "score": 0,
+      "categories": [],
+      "report_url": "https://urlscan.io/api/v1/result/019d93cd-7fde-75a2-8eb4-b0044e5c1a94/",
+      "screenshot_url": "https://urlscan.io/screenshots/019d93cd-7fde-75a2-8eb4-b0044e5c1a94.png",
+      "brand": null,
+      "server": "cloudflare"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Classifier output indicates Phishing with 65.00% confidence. Threat intelligence shows 0 benign (0.0%), 10 with threat signals (11.0%) out of 91 threat engines. Web safety validation did not identify direct threat matches. Domain age is 1 days, which increased the risk score by 65 points. Final decision: SUSPICIOUS.",
+    "layer5_result": {
+      "page_title": "",
+      "login_form_suspicion": 0,
+      "brand_impersonation_suspicion": 0,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 0
+    },
+    "explanation": null,
+    "screenshot_url": "https://urlscan.io/screenshots/019d93cd-7fde-75a2-8eb4-b0044e5c1a94.png",
+    "domain_age": 1,
+    "ssl_result": {
+      "valid": null,
+      "self_signed": false,
+      "domain_match": false,
+      "error": "[Errno 11001] getaddrinfo failed"
+    },
+    "timestamp": "2026-04-16T06:19:58.076338",
+    "scan_type": "url"
+  },
+  {
+    "url": "https://netempresasbradesco.com/login.php?hash=114824806769e00dd4de0160.15861558",
+    "verdict": "SUSPICIOUS",
+    "confidence": 0.45,
+    "threat_score": 70,
+    "ai_result": {
+      "prediction": "Phishing",
+      "probabilities": {
+        "Benign": 0.47000000000000003,
+        "Phishing": 0.45,
+        "Malware": 0.08000000000000002
+      },
+      "confidence": 0.45,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 12,
+      "suspicious": 0,
+      "harmless": 48,
+      "undetected": 31,
+      "total_engines": 91,
+      "scan_url": "https://www.virustotal.com/gui/url/u-b3187419ad9675d006d9e5906c7c62612f518295c3692965291fdcca34ab687a-c0e0ed19/detection",
+      "threat_names": []
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": []
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": true,
+      "malicious": false,
+      "score": 0,
+      "categories": [],
+      "report_url": "https://urlscan.io/api/v1/result/019d93cd-78c5-76fa-97b5-f68cf39c8807/",
+      "screenshot_url": "https://urlscan.io/screenshots/019d93cd-78c5-76fa-97b5-f68cf39c8807.png",
+      "brand": null,
+      "server": "cloudflare"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Classifier output indicates Phishing with 45.00% confidence. Threat intelligence shows 0 benign (0.0%), 12 with threat signals (13.2%) out of 91 threat engines. Web safety validation did not identify direct threat matches. Domain age is 0 days, which increased the risk score by 50 points. Final decision: SUSPICIOUS.",
+    "layer5_result": {
+      "page_title": "Suspected phishing site | Cloudflare",
+      "login_form_suspicion": 20,
+      "brand_impersonation_suspicion": 0,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 20
+    },
+    "explanation": null,
+    "screenshot_url": "https://urlscan.io/screenshots/019d93cd-78c5-76fa-97b5-f68cf39c8807.png",
+    "domain_age": 0,
+    "ssl_result": {
+      "valid": true,
+      "self_signed": false,
+      "domain_match": true,
+      "issuer": "Let's Encrypt"
+    },
+    "timestamp": "2026-04-16T06:20:11.398297",
+    "scan_type": "url"
+  },
+  {
+    "url": "https://ubrxii.cn/",
+    "verdict": "SAFE",
+    "confidence": 0.95,
+    "threat_score": 12,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.95,
+        "Phishing": 0.037500000000000006,
+        "Malware": 0.0125
+      },
+      "confidence": 0.95,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 9,
+      "suspicious": 1,
+      "harmless": 49,
+      "undetected": 32,
+      "total_engines": 91,
+      "scan_url": "https://www.virustotal.com/gui/url/u-87a573fd744448276255e38abb922ec242a7bc62064c188779608324d59879c1-84a291e4/detection",
+      "threat_names": []
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": []
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": true,
+      "malicious": false,
+      "score": 0,
+      "categories": [],
+      "report_url": "https://urlscan.io/api/v1/result/019d8fde-9218-774b-a60b-0d5e458d60f1/",
+      "screenshot_url": "https://urlscan.io/screenshots/019d8fde-9218-774b-a60b-0d5e458d60f1.png",
+      "brand": null,
+      "server": "cloudflare"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Classifier output indicates Benign with 95.00% confidence. Threat intelligence shows 0 benign (0.0%), 9 with threat signals (9.9%) out of 91 threat engines. Web safety validation did not identify direct threat matches. Domain age is 344 days. Final decision: SAFE.",
+    "layer5_result": {
+      "page_title": "\u4f01\u696d\u60c5\u5831\uff5c\u30bd\u30cb\u30fc\u9280\u884c\uff08\u30cd\u30c3\u30c8\u9280\u884c\uff09",
+      "login_form_suspicion": 0,
+      "brand_impersonation_suspicion": 45,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 45
+    },
+    "explanation": null,
+    "screenshot_url": "https://urlscan.io/screenshots/019d8fde-9218-774b-a60b-0d5e458d60f1.png",
+    "domain_age": 344,
+    "ssl_result": {
+      "valid": true,
+      "self_signed": false,
+      "domain_match": true,
+      "issuer": "Let's Encrypt"
+    },
+    "timestamp": "2026-04-16T06:34:12.928102",
+    "scan_type": "url"
+  },
+  {
+    "url": "http://allegrolokalnie.40009021.cfd",
+    "verdict": "MALWARE",
+    "confidence": 0.45,
+    "threat_score": 100,
+    "ai_result": {
+      "prediction": "Phishing",
+      "probabilities": {
+        "Benign": 0.47000000000000003,
+        "Phishing": 0.45,
+        "Malware": 0.08000000000000002
+      },
+      "confidence": 0.45,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 15,
+      "suspicious": 3,
+      "harmless": 44,
+      "undetected": 29,
+      "total_engines": 91,
+      "scan_url": "https://www.virustotal.com/gui/url/u-57d4eb84078c6e5476c2dca5a51c52fd462c7b97341c7fd2a212b0b7d9669d28-0c1d10d6/detection",
+      "threat_names": []
+    },
+    "gsb_result": {
+      "is_safe": false,
+      "threat_types": [
+        "SOCIAL_ENGINEERING"
+      ],
+      "platform_types": []
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": false,
+      "malicious": false,
+      "score": 0,
+      "report_url": "https://urlscan.io/search/#page.url%3A%22http%3A//allegrolokalnie.40009021.cfd%22"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Classifier output indicates Phishing with 45.00% confidence. Threat intelligence shows 0 benign (0.0%), 15 with threat signals (16.5%) out of 91 threat engines. Web safety validation identified threat indicators. Final decision: MALWARE.",
+    "layer5_result": {
+      "page_title": "",
+      "login_form_suspicion": 0,
+      "brand_impersonation_suspicion": 0,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 0
+    },
+    "explanation": null,
+    "screenshot_url": null,
+    "domain_age": 0,
+    "ssl_result": {
+      "valid": null,
+      "self_signed": false,
+      "domain_match": false,
+      "error": "[Errno 11001] getaddrinfo failed"
+    },
+    "timestamp": "2026-04-16T06:35:20.498730",
+    "scan_type": "url"
+  },
+  {
+    "url": "https://egzkcxvolap.z47.web.core.windows.net/",
+    "verdict": "SUSPICIOUS",
+    "confidence": 0.85,
+    "threat_score": 48,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.85,
+        "Phishing": 0.11250000000000002,
+        "Malware": 0.037500000000000006
+      },
+      "confidence": 0.85,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 14,
+      "suspicious": 0,
+      "harmless": 48,
+      "undetected": 29,
+      "total_engines": 91,
+      "scan_url": "https://www.virustotal.com/gui/url/u-780f407c7cac835e775d883b959823420f1e9f045d82649fb0c94fe53f18d6c1-6602070d/detection",
+      "threat_names": []
+    },
+    "gsb_result": {
+      "is_safe": false,
+      "threat_types": [
+        "SOCIAL_ENGINEERING"
+      ],
+      "platform_types": []
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": true,
+      "malicious": false,
+      "score": 0,
+      "categories": [],
+      "report_url": "https://urlscan.io/api/v1/result/019d93cd-741d-70ab-a602-13d8d86f2de1/",
+      "screenshot_url": "https://urlscan.io/screenshots/019d93cd-741d-70ab-a602-13d8d86f2de1.png",
+      "brand": null,
+      "server": "Windows-Azure-Web/1.0 Microsoft-HTTPAPI/2.0"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Classifier output indicates Benign with 85.00% confidence. Threat intelligence shows 0 benign (0.0%), 14 with threat signals (15.4%) out of 91 threat engines. Web safety validation identified threat indicators. Domain age is 11207 days, which reduced the risk score by 20 points. Final decision: SUSPICIOUS.",
+    "layer5_result": {
+      "page_title": "DEMO",
+      "login_form_suspicion": 20,
+      "brand_impersonation_suspicion": 45,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 65
+    },
+    "explanation": null,
+    "screenshot_url": "https://urlscan.io/screenshots/019d93cd-741d-70ab-a602-13d8d86f2de1.png",
+    "domain_age": 11207,
+    "ssl_result": {
+      "valid": true,
+      "self_signed": false,
+      "domain_match": false,
+      "issuer": "Microsoft Corporation"
+    },
+    "timestamp": "2026-04-16T06:37:44.563227",
+    "scan_type": "url"
+  },
+  {
+    "url": "http://allegrolokalnie.40009022.cfd",
+    "verdict": "MALWARE",
+    "confidence": 0.45,
+    "threat_score": 100,
+    "ai_result": {
+      "prediction": "Phishing",
+      "probabilities": {
+        "Benign": 0.47000000000000003,
+        "Phishing": 0.45,
+        "Malware": 0.08000000000000002
+      },
+      "confidence": 0.45,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 20,
+      "suspicious": 3,
+      "harmless": 40,
+      "undetected": 28,
+      "total_engines": 91,
+      "scan_url": "https://www.virustotal.com/gui/url/u-6a775ae5a13d14e057512f1a2f2111c74c849ef01bad8e4225fac3dba64a7f10-002ae14b/detection",
+      "threat_names": []
+    },
+    "gsb_result": {
+      "is_safe": false,
+      "threat_types": [
+        "SOCIAL_ENGINEERING"
+      ],
+      "platform_types": []
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": false,
+      "malicious": false,
+      "score": 0,
+      "report_url": "https://urlscan.io/search/#page.url%3A%22http%3A//allegrolokalnie.40009022.cfd%22"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Classifier output indicates Phishing with 45.00% confidence. Threat intelligence shows 0 benign (0.0%), 20 with threat signals (22.0%) out of 91 threat engines. Web safety validation identified threat indicators. Final decision: MALWARE.",
+    "layer5_result": {
+      "page_title": "",
+      "login_form_suspicion": 0,
+      "brand_impersonation_suspicion": 0,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 0
+    },
+    "explanation": null,
+    "screenshot_url": null,
+    "domain_age": 0,
+    "ssl_result": {
+      "valid": null,
+      "self_signed": false,
+      "domain_match": false,
+      "error": "[Errno 11001] getaddrinfo failed"
+    },
+    "timestamp": "2026-04-16T06:47:50.089115",
+    "scan_type": "url"
+  },
+  {
+    "url": "https://cancel.promrca.fpos.in/REF0419T",
+    "verdict": "SAFE",
+    "confidence": 0.85,
+    "threat_score": 10,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.85,
+        "Phishing": 0.11250000000000002,
+        "Malware": 0.037500000000000006
+      },
+      "confidence": 0.85,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 10,
+      "suspicious": 2,
+      "harmless": 51,
+      "undetected": 28,
+      "total_engines": 91,
+      "scan_url": "https://www.virustotal.com/gui/url/u-28139001e4c1c38df2b11096e187f3ba0bef68571620ed409e8577ef7edc85dc-fedd3ee2/detection",
+      "threat_names": []
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": []
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": false,
+      "malicious": false,
+      "score": 0,
+      "report_url": "https://urlscan.io/search/#page.url%3A%22https%3A//cancel.promrca.fpos.in/REF0419T%22"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Classifier output indicates Benign with 85.00% confidence. Threat intelligence shows 0 benign (0.0%), 10 with threat signals (11.0%) out of 91 threat engines. Web safety validation did not identify direct threat matches. Domain age is 428 days, which reduced the risk score by 20 points. Final decision: SAFE.",
+    "layer5_result": {
+      "page_title": "Google",
+      "login_form_suspicion": 20,
+      "brand_impersonation_suspicion": 45,
+      "title_domain_mismatch_suspicion": 40,
+      "total_layer5_suspicion": 105
+    },
+    "explanation": null,
+    "screenshot_url": null,
+    "domain_age": 428,
+    "ssl_result": {
+      "valid": true,
+      "self_signed": false,
+      "domain_match": true,
+      "issuer": "Let's Encrypt"
+    },
+    "timestamp": "2026-04-16T06:48:13.444638",
+    "scan_type": "url"
+  },
+  {
+    "url": "https://prod1-stpmex.cfd",
+    "verdict": "SUSPICIOUS",
+    "confidence": 0.95,
+    "threat_score": 70,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.95,
+        "Phishing": 0.037500000000000006,
+        "Malware": 0.0125
+      },
+      "confidence": 0.95,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 12,
+      "suspicious": 0,
+      "harmless": 49,
+      "undetected": 30,
+      "total_engines": 91,
+      "scan_url": "https://www.virustotal.com/gui/url/u-0ce8a4b7faf7c1e1565775cc3ccfe7e96ca3d3c0f8cfb524ff209a6989472f98-c18cae6e/detection",
+      "threat_names": []
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": []
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": true,
+      "malicious": false,
+      "score": 0,
+      "categories": [],
+      "report_url": "https://urlscan.io/api/v1/result/019d9396-952f-74c6-b6ab-3db632487aef/",
+      "screenshot_url": "https://urlscan.io/screenshots/019d9396-952f-74c6-b6ab-3db632487aef.png",
+      "brand": null,
+      "server": "cloudflare"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Classifier output indicates Benign with 95.00% confidence. Threat intelligence shows 0 benign (0.0%), 12 with threat signals (13.2%) out of 91 threat engines. Web safety validation did not identify direct threat matches. Domain age is 1 days, which increased the risk score by 50 points. Final decision: SUSPICIOUS.",
+    "layer5_result": {
+      "page_title": "Suspected phishing site | Cloudflare",
+      "login_form_suspicion": 20,
+      "brand_impersonation_suspicion": 0,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 20
+    },
+    "explanation": null,
+    "screenshot_url": "https://urlscan.io/screenshots/019d9396-952f-74c6-b6ab-3db632487aef.png",
+    "domain_age": 1,
+    "ssl_result": {
+      "valid": true,
+      "self_signed": false,
+      "domain_match": true,
+      "issuer": "Let's Encrypt"
+    },
+    "timestamp": "2026-04-16T06:48:36.363397",
+    "scan_type": "url"
+  },
+  {
+    "url": "https://prod1-stpmex.cfd/login-code.html",
+    "verdict": "SUSPICIOUS",
+    "confidence": 0.45,
+    "threat_score": 70,
+    "ai_result": {
+      "prediction": "Phishing",
+      "probabilities": {
+        "Benign": 0.47000000000000003,
+        "Phishing": 0.45,
+        "Malware": 0.08000000000000002
+      },
+      "confidence": 0.45,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 12,
+      "suspicious": 0,
+      "harmless": 49,
+      "undetected": 30,
+      "total_engines": 91,
+      "scan_url": "https://www.virustotal.com/gui/url/u-f01fcd158eeed3d16df425ae0d183e41cf4e7a1d877f6409baa26a3e2e8ccee3-7c4d26ed/detection",
+      "threat_names": []
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": []
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": true,
+      "malicious": false,
+      "score": 0,
+      "categories": [],
+      "report_url": "https://urlscan.io/api/v1/result/019d9396-952f-74c6-b6ab-3db632487aef/",
+      "screenshot_url": "https://urlscan.io/screenshots/019d9396-952f-74c6-b6ab-3db632487aef.png",
+      "brand": null,
+      "server": "cloudflare"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Classifier output indicates Phishing with 45.00% confidence. Threat intelligence shows 0 benign (0.0%), 12 with threat signals (13.2%) out of 91 threat engines. Web safety validation did not identify direct threat matches. Domain age is 1 days, which increased the risk score by 50 points. Final decision: SUSPICIOUS.",
+    "layer5_result": {
+      "page_title": "Suspected phishing site | Cloudflare",
+      "login_form_suspicion": 20,
+      "brand_impersonation_suspicion": 0,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 20
+    },
+    "explanation": null,
+    "screenshot_url": "https://urlscan.io/screenshots/019d9396-952f-74c6-b6ab-3db632487aef.png",
+    "domain_age": 1,
+    "ssl_result": {
+      "valid": true,
+      "self_signed": false,
+      "domain_match": true,
+      "issuer": "Let's Encrypt"
+    },
+    "timestamp": "2026-04-16T06:49:12.693764",
+    "scan_type": "url"
+  },
+  {
+    "url": "https://allegrolokalnie.pl-oferta429599.sbs",
+    "verdict": "PHISHING",
+    "confidence": 0.7000000000000001,
+    "threat_score": 100,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.7000000000000001,
+        "Phishing": 0.225,
+        "Malware": 0.07500000000000001
+      },
+      "confidence": 0.7000000000000001,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 19,
+      "suspicious": 3,
+      "harmless": 43,
+      "undetected": 26,
+      "total_engines": 91,
+      "scan_url": "https://www.virustotal.com/gui/url/u-6bc885ad6f23d6872facf7f932bd12be13f518a3b05e1da3008ea221ad57f292-24793a44/detection",
+      "threat_names": []
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": []
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": true,
+      "malicious": false,
+      "score": 0,
+      "categories": [],
+      "report_url": "https://urlscan.io/api/v1/result/019d935f-b889-70eb-9e09-c439fac17360/",
+      "screenshot_url": "https://urlscan.io/screenshots/019d935f-b889-70eb-9e09-c439fac17360.png",
+      "brand": null,
+      "server": "cloudflare"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Classifier output indicates Benign with 70.00% confidence. Threat intelligence shows 0 benign (0.0%), 19 with threat signals (20.9%) out of 91 threat engines. Web safety validation did not identify direct threat matches. Domain age is 1 days, which increased the risk score by 80 points. Final decision: PHISHING.",
+    "layer5_result": {
+      "page_title": "",
+      "login_form_suspicion": 0,
+      "brand_impersonation_suspicion": 0,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 0
+    },
+    "explanation": null,
+    "screenshot_url": "https://urlscan.io/screenshots/019d935f-b889-70eb-9e09-c439fac17360.png",
+    "domain_age": 1,
+    "ssl_result": {
+      "valid": true,
+      "self_signed": false,
+      "domain_match": false,
+      "issuer": "Let's Encrypt"
+    },
+    "timestamp": "2026-04-16T06:50:31.846097",
+    "scan_type": "url"
+  },
+  {
+    "url": "https://allegrolokalnie.pl-oferta1498978.sbs",
+    "verdict": "PHISHING",
+    "confidence": 0.7000000000000001,
+    "threat_score": 100,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.7000000000000001,
+        "Phishing": 0.225,
+        "Malware": 0.07500000000000001
+      },
+      "confidence": 0.7000000000000001,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 18,
+      "suspicious": 3,
+      "harmless": 42,
+      "undetected": 28,
+      "total_engines": 91,
+      "scan_url": "https://www.virustotal.com/gui/url/u-219a76e127ec2289e98e0c57203bc55d6bf1ed638c40c771d860cb82bea06105-b7aa3a7f/detection",
+      "threat_names": []
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": []
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": true,
+      "malicious": false,
+      "score": 0,
+      "categories": [],
+      "report_url": "https://urlscan.io/api/v1/result/019d935f-b500-7359-a8e7-f2116b8b6e53/",
+      "screenshot_url": "https://urlscan.io/screenshots/019d935f-b500-7359-a8e7-f2116b8b6e53.png",
+      "brand": null,
+      "server": "cloudflare"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Classifier output indicates Benign with 70.00% confidence. Threat intelligence shows 0 benign (0.0%), 18 with threat signals (19.8%) out of 91 threat engines. Web safety validation did not identify direct threat matches. Domain age is 1 days, which increased the risk score by 80 points. Final decision: PHISHING.",
+    "layer5_result": {
+      "page_title": "",
+      "login_form_suspicion": 0,
+      "brand_impersonation_suspicion": 0,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 0
+    },
+    "explanation": null,
+    "screenshot_url": "https://urlscan.io/screenshots/019d935f-b500-7359-a8e7-f2116b8b6e53.png",
+    "domain_age": 1,
+    "ssl_result": {
+      "valid": true,
+      "self_signed": false,
+      "domain_match": false,
+      "issuer": "Let's Encrypt"
+    },
+    "timestamp": "2026-04-16T06:54:18.173986",
+    "scan_type": "url"
+  },
+  {
+    "url": "http://npm install lodash",
+    "verdict": "SUSPICIOUS",
+    "confidence": 0.85,
+    "threat_score": 45,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.85,
+        "Phishing": 0.11250000000000002,
+        "Malware": 0.037500000000000006
+      },
+      "confidence": 0.85,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 0,
+      "undetected": 0,
+      "total_engines": 0,
+      "scan_url": "",
+      "threat_names": [],
+      "status": "unavailable",
+      "error": "Client error '400 Bad Request' for url 'https://www.virustotal.com/api/v3/urls'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/400"
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": []
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": false,
+      "malicious": false,
+      "score": 0,
+      "report_url": "https://urlscan.io/search/#page.url%3A%22http%3A//npm%20install%20lodash%22"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Classifier output indicates Benign with 85.00% confidence. Threat intelligence shows 0 benign (0.0%), 0 with threat signals (0.0%) out of 0 threat engines. Web safety validation did not identify direct threat matches. Final decision: SUSPICIOUS.",
+    "layer5_result": {
+      "page_title": "",
+      "login_form_suspicion": 0,
+      "brand_impersonation_suspicion": 0,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 0
+    },
+    "explanation": null,
+    "screenshot_url": null,
+    "domain_age": 0,
+    "ssl_result": {
+      "valid": null,
+      "self_signed": false,
+      "domain_match": false,
+      "error": "[Errno 11001] getaddrinfo failed"
+    },
+    "timestamp": "2026-04-16T07:03:05.273449",
+    "scan_type": "url"
+  },
+  {
+    "url": "https://allegrolokalnie.935434.cfd",
+    "verdict": "MALWARE",
+    "confidence": 0.7000000000000001,
+    "threat_score": 90,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.7000000000000001,
+        "Phishing": 0.225,
+        "Malware": 0.07500000000000001
+      },
+      "confidence": 0.7000000000000001,
+      "mode": "heuristic",
+      "attention_weights": [],
+      "url_flags": {
+        "punycode": false,
+        "homograph": false,
+        "shortener": false
+      }
+    },
+    "vt_result": {
+      "malicious": 15,
+      "suspicious": 3,
+      "harmless": 45,
+      "undetected": 28,
+      "total_engines": 91,
+      "scan_url": "https://www.virustotal.com/gui/url/u-2b57208e4bbe5bd4fbb66a3b2e2c40d6d7c4359e7aa580a7cb348149a7da7377-5c31637e/detection",
+      "threat_names": []
+    },
+    "gsb_result": {
+      "is_safe": false,
+      "threat_types": [
+        "SOCIAL_ENGINEERING"
+      ],
+      "platform_types": []
+    },
+    "phishtank_result": {
+      "status": "unavailable",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": false,
+      "malicious": false,
+      "score": 0,
+      "report_url": "https://urlscan.io/search/#page.url%3A%22https%3A//allegrolokalnie.935434.cfd%22"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Classifier output indicates Benign with 70.00% confidence. Threat intelligence shows 0 benign (0.0%), 15 with threat signals (16.5%) out of 91 threat engines. Web safety validation identified threat indicators. Final decision: MALWARE.",
+    "layer5_result": {
+      "page_title": "",
+      "login_form_suspicion": 0,
+      "brand_impersonation_suspicion": 0,
+      "title_domain_mismatch_suspicion": 0,
+      "total_layer5_suspicion": 0
+    },
+    "explanation": null,
+    "screenshot_url": null,
+    "domain_age": 0,
+    "ssl_result": {
+      "valid": null,
+      "self_signed": false,
+      "domain_match": false,
+      "error": "[Errno 11001] getaddrinfo failed"
+    },
+    "timestamp": "2026-04-16T07:03:34.218813",
     "scan_type": "url"
   }
 ]
