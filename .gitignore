@@ -22,8 +22,10 @@ venv.bak/
 
 # Node
 node_modules/
+.vscode/
+*.log
 dist/
-.DS_Store
+build/
 
 # DB
 scan_cache.db
