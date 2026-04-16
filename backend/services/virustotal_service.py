@@ -13,8 +13,13 @@ if not VT_API_KEY:
 BASE_URL = 'https://www.virustotal.com/api/v3/'
 
 
+# Ensure headers do not contain None values
+headers = {'x-apikey': VT_API_KEY} if VT_API_KEY else {}
+
+
 async def submit_url(url: str) -> str:
-    headers = {'x-apikey': VT_API_KEY}
+    if not headers:
+        raise ValueError("VT_API_KEY is not configured")
     data = {'url': url}
     async with httpx.AsyncClient(timeout=30) as client:
         response = await client.post(BASE_URL + 'urls', headers=headers, data=data)
@@ -23,7 +28,8 @@ async def submit_url(url: str) -> str:
 
 
 async def get_analysis(analysis_id: str) -> dict:
-    headers = {'x-apikey': VT_API_KEY}
+    if not headers:
+        raise ValueError("VT_API_KEY is not configured")
     async with httpx.AsyncClient(timeout=30) as client:
         response = await client.get(BASE_URL + f'analyses/{analysis_id}', headers=headers)
         response.raise_for_status()
@@ -33,13 +39,13 @@ async def get_analysis(analysis_id: str) -> dict:
 async def scan(url: str) -> dict:
     analysis_id = await submit_url(url)
 
-    # Poll for completion
-    for _ in range(30):
+    # Poll for completion with reduced interval
+    for _ in range(15):  # Reduced iterations to 15
         analysis = await get_analysis(analysis_id)
         status = analysis.get('data', {}).get('attributes', {}).get('status')
         if status == 'completed':
             break
-        await asyncio.sleep(2)
+        await asyncio.sleep(1)  # Reduced sleep interval to 1 second
     else:
         raise Exception('VirusTotal scan timeout')
 

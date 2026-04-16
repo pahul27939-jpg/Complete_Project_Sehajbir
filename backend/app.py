@@ -66,6 +66,10 @@ async def health_check():
     ai_mode = model.get("mode", "model") if isinstance(model, dict) else "model"
     return {"status": "ok", "model_loaded": model is not None, "ai_mode": ai_mode}
 
+@app.get("/")
+async def root():
+    return {"message": "Backend running successfully"}
+
 if __name__ == "__main__":
     import uvicorn
     uvicorn.run(app, host="0.0.0.0", port=8080)

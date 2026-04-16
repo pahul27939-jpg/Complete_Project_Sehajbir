@@ -148,12 +148,6 @@ export default function Scanner() {
     }
   };
 
-  const handleKeyDown = (event: React.KeyboardEvent<HTMLInputElement>) => {
-    if (event.key === "Enter") {
-      handleScan();
-    }
-  };
-
   return (
     <section id="scanner" className="py-20 px-4 max-w-6xl mx-auto scroll-mt-20">
       <motion.div
@@ -173,11 +167,11 @@ export default function Scanner() {
                 </div>
                 <input
                 type="text"
+                placeholder="Paste suspicious URL here..."
+                className="pl-14 pr-6 py-5 w-full rounded-2xl bg-black border border-white/10 focus:border-purple-500 outline-none transition-all text-white text-lg shadow-inner"
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
-                onKeyDown={handleKeyDown}
-                placeholder="Enter URL to scan"
-                className="pl-14 pr-6 py-5 w-full rounded-2xl bg-black border border-white/10 focus:border-purple-500 outline-none transition-all text-white text-lg shadow-inner"
+                onKeyDown={(e) => e.key === "Enter" && handleScan()}
                 />
             </div>
 
