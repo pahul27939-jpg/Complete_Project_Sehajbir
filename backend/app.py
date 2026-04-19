@@ -12,10 +12,10 @@ import json
 import os
 from datetime import datetime
 
-from backend.routes.scan import router as scan_router
-from backend.routes.email_scan import router as email_router
-from backend.routes.history import router as history_router
-from backend.services.model_service import load_model
+from .routes.scan import router as scan_router
+from .routes.email_scan import router as email_router
+from .routes.history import router as history_router
+from .services.model_service import load_model
 
 limiter = Limiter(key_func=get_remote_address)
 

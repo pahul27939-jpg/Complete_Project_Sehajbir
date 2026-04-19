@@ -47,14 +47,24 @@ async def check_ssl_certificate(domain):
         cert = conn.getpeercert()
         conn.close()
         
-        issuer = dict(x[0] for x in cert['issuer'])
-        subject = dict(x[0] for x in cert['subject'])
-        issued_to = subject.get('commonName', '')
-        issued_by = issuer.get('organizationName', '')
-        
-        self_signed = issued_to == issued_by
-        domain_match = domain in issued_to or domain in cert.get('subjectAltName', [])
-        
+        if cert:
+            issuer = {k: v for x in cert.get('issuer', []) for k, v in x}
+            subject = {k: v for x in cert.get('subject', []) for k, v in x}
+            issued_to = subject.get('commonName', '')
+            issued_by = issuer.get('organizationName', '')
+            self_signed = issued_to == issued_by
+            domain_match = domain in issued_to or domain in [altname[1] for altname in cert.get('subjectAltName', []) if isinstance(altname, tuple)]
+        else:
+            return {"valid": None, "self_signed": False, "domain_match": False, "error": "No certificate found"}
+
+        # Initialize concurrent task results
+        vt_result = {}
+        gsb_result = {}
+        phishtank_result = {}
+        urlscan_result = {}
+        checkphish_result = {}
+        ssl_result = {"valid": None}
+
         return {
             "valid": True,
             "self_signed": self_signed,
@@ -290,8 +300,31 @@ async def scan_url(request: ScanRequest):
             return_exceptions=True,
         )
 
-        vt_result, gsb_result, phishtank_result, urlscan_result, checkphish_result, page_title, page_html, ssl_result = concurrent_results
+        # Assign default values to concurrent task results
+        vt_result, gsb_result, phishtank_result, urlscan_result, checkphish_result, page_title, page_html, ssl_result = await asyncio.gather(
+            vt_scan(normalized_url),
+            gsb_check(normalized_url),
+            phishtank_check(normalized_url),
+            urlscan_check(normalized_url),
+            checkphish_check(normalized_url),
+            fetch_page_title(normalized_url),
+            fetch_page_html(normalized_url),
+            check_ssl_certificate(urlparse(normalized_url).netloc),
+            return_exceptions=True,
+        )
 
+        # Validate concurrent task results
+        vt_result = vt_result if isinstance(vt_result, dict) else {}
+        gsb_result = gsb_result if isinstance(gsb_result, dict) else {}
+        phishtank_result = phishtank_result if isinstance(phishtank_result, dict) else {}
+        urlscan_result = urlscan_result if isinstance(urlscan_result, dict) else {}
+        checkphish_result = checkphish_result if isinstance(checkphish_result, dict) else {}
+        ssl_result = ssl_result if isinstance(ssl_result, dict) else {"valid": None}
+
+        # Handle potential None or invalid results
+        screenshot_url = urlscan_result.get("screenshot_url") if isinstance(urlscan_result, dict) else None
+
+        # Handle exceptions (same logic as single scan)
         if isinstance(vt_result, Exception):
             vt_result = {
                 "malicious": 0,
@@ -389,7 +422,7 @@ async def scan_url(request: ScanRequest):
             fusion_explanation=fused["explanation"],
             layer5_result=layer5_result,
             explanation=explanation,
-            screenshot_url=urlscan_result.get("screenshot_url"),
+            screenshot_url=screenshot_url,
             domain_age=fused.get("domain_age") or 0,
             ssl_result=ssl_result,
             timestamp=datetime.utcnow().isoformat()
@@ -444,6 +477,17 @@ async def batch_scan_urls(request: BatchScanRequest):
                 )
 
                 vt_result, gsb_result, phishtank_result, urlscan_result, checkphish_result, page_title, page_html, ssl_result = external_results
+
+                # Validate concurrent task results
+                vt_result = vt_result if isinstance(vt_result, dict) else {}
+                gsb_result = gsb_result if isinstance(gsb_result, dict) else {}
+                phishtank_result = phishtank_result if isinstance(phishtank_result, dict) else {}
+                urlscan_result = urlscan_result if isinstance(urlscan_result, dict) else {}
+                checkphish_result = checkphish_result if isinstance(checkphish_result, dict) else {}
+                ssl_result = ssl_result if isinstance(ssl_result, dict) else {"valid": None}
+
+                # Handle potential None or invalid results
+                screenshot_url = urlscan_result.get("screenshot_url") if isinstance(urlscan_result, dict) else None
 
                 # Handle exceptions (same logic as single scan)
                 if isinstance(vt_result, Exception):
